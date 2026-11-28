@@ -52,7 +52,7 @@
   "knowledge": {
     "docs": "workspace",
     "effect": "workspace",
-    "software-engineering": "workspace"
+    "sdlc": "workspace"
   },
   "subagents": {
     "researcher": "workspace"
@@ -61,7 +61,7 @@
     "effect": "workspace",
     "docs": "workspace",
     "research": "workspace",
-    "software-engineering": "workspace",
+    "sdlc": "workspace",
     "software-maintenance": "workspace",
     "axe": "agentxm:@agentxm/packs/axe"
   },

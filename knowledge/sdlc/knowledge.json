@@ -1,15 +1,15 @@
 {
   "$schema": "https://axm.sh/schemas/knowledge.schema.json",
   "owner": "@craigsmitham",
-  "name": "software-engineering",
-  "version": "5.1.0",
+  "name": "sdlc",
+  "version": "1.0.0",
   "type": "knowledge",
   "format": {
     "name": "okf",
     "version": "0.2"
   },
   "bundleRoot": "src",
-  "description": "The software engineering lifecycle and the path from implementing a change to confirming its effect in production.",
+  "description": "The software development lifecycle and the path from implementing a change to confirming its effect in production.",
   "license": "CC-BY-SA-4.0 AND CC-BY-4.0",
   "homepage": "https://github.com/craigsmitham/agent-extensions",
   "keywords": [
@@ -25,10 +25,10 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/craigsmitham/agent-extensions",
-    "directory": "knowledge/software-engineering"
+    "directory": "knowledge/sdlc"
   },
   "standalone": false,
   "recommendedPacks": [
-    "@craigsmitham/packs/software-engineering"
+    "@craigsmitham/packs/sdlc"
   ]
 }

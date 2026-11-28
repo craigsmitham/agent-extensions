@@ -45,8 +45,8 @@ axe = { package = "registry.agentxm.ai/@agentxm/packs/axe", name = "@agentxm/pac
 contract = 1
 
 [projections.knowledge.units."AGENTS.md"]
-gen = "sha256:7fd99c2b633f5f24a78e546901eb8bdbe808733bf04f33dad71c864255fc32d3"
-output = "sha256:fce264f33ff62dc10758b6eb1fd9fe775b3373700264c0edf2e33d8987786f36"
+gen = "sha256:784d9b99e5c803a7c69e70fa61d89eaf3d58831f3bfc3bd8e7c89084f785efd4"
+output = "sha256:a66378c001b9c0cb82cc57b6211dbf2805be531ab6df435cd395edb88e7b1d45"
 
 [projections.instructions]
 contract = 1

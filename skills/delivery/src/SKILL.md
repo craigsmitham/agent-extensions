@@ -45,9 +45,9 @@ effort. Count queueing and rework in elapsed time.
   or what will observe it.
 
 For the delivery model and its measures, use the shared SWE concept
-`@craigsmitham/knowledge/software-engineering#release-engineering/foundations/delivering-a-software-change`.
+`@craigsmitham/knowledge/sdlc#release-engineering/foundations/delivering-a-software-change`.
 For hook placement, concurrent integration, and rollout decisions, use
-`@craigsmitham/knowledge/software-engineering#release-engineering/guides/direct-to-main-delivery`.
+`@craigsmitham/knowledge/sdlc#release-engineering/guides/direct-to-main-delivery`.
 Resolve either through host discovery or `axm knowledge concepts get '<reference>'`.
 
 ## Assess the path to production
@@ -85,7 +85,7 @@ selection carries that finding, its baseline, target, and verification into
 **improve**. Resolve short replies against the choices actually displayed.
 
 For a worked report and guidance on choosing limits, consult
-`@craigsmitham/knowledge/software-engineering#release-engineering/guides/assessing-the-path-to-production`.
+`@craigsmitham/knowledge/sdlc#release-engineering/guides/assessing-the-path-to-production`.
 
 ## Improve the path to production
 

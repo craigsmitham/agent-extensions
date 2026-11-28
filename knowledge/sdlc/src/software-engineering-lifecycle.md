@@ -1,11 +1,11 @@
 ---
 type: Explanation
-title: The software engineering lifecycle
+title: The software development lifecycle
 description: Six recurring activities connect the reason for a software change to what happens when people use it.
 tags: [software-engineering, lifecycle, delivery, operations]
 license: CC-BY-SA-4.0
 ---
-# The software engineering lifecycle
+# The software development lifecycle
 
 Suppose customers who forget their passwords have to call support. The team ships a self-service recovery link. The deployment succeeds. How will the team know whether it solved the original problem?
 

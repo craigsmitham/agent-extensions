@@ -145,11 +145,11 @@ find_authored_manifests() {
 expected=(
   knowledge/docs
   knowledge/effect
-  knowledge/software-engineering
+  knowledge/sdlc
   packs/docs
   packs/effect
   packs/research
-  packs/software-engineering
+  packs/sdlc
   packs/software-maintenance
   rules/use-effect
   skills/align
