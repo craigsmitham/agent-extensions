@@ -38,15 +38,15 @@ The shared knowledge bundle supports lookup by activity or by discipline. It cov
 
 ## Upgrade from software-engineering
 
-Record your current package versions with `axm list` before switching. Install the new pack and check that the concept lookup works before removing the old pack registration.
+Record your current package versions with `axm list` before switching. The packs require different versions of `delivery`, so remove the old pack before installing SDLC. If installation fails, reinstall your previous pack version. To try SDLC before removing the old pack, use a separate workspace.
 
 ```sh
+axm uninstall @craigsmitham/packs/software-engineering
 axm install @craigsmitham/packs/sdlc
 axm knowledge concepts get '@craigsmitham/knowledge/sdlc#release-engineering/foundations/delivering-a-software-change'
-axm uninstall @craigsmitham/packs/software-engineering
 ```
 
-If you installed the knowledge bundle directly, install `@craigsmitham/knowledge/sdlc`, verify the lookup above, then uninstall `@craigsmitham/knowledge/software-engineering`. In direct concept references, change the bundle identity to `@craigsmitham/knowledge/sdlc` and keep the path after `#`. Check `axm list` for separately installed copies or pins of `delivery`. The SDLC pack needs `delivery` 0.3.x.
+If you installed the knowledge bundle directly, install `@craigsmitham/knowledge/sdlc`, verify the lookup above, then uninstall `@craigsmitham/knowledge/software-engineering`. In direct concept references, change the bundle identity to `@craigsmitham/knowledge/sdlc` and keep the path after `#`. Check `axm list` for separately installed copies or pins of `delivery`. The SDLC pack needs `delivery` 0.3.x. If your workspace enforces a minimum release age, wait for the new releases to become eligible or add `--ignore-release-age` to the install command to use them immediately.
 
 ## License
 
