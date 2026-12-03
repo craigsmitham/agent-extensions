@@ -1,0 +1,25 @@
+{
+  "$schema": "https://axm.sh/schemas/skill.schema.json",
+  "owner": "@craigsmitham",
+  "type": "skill",
+  "name": "testing",
+  "version": "0.1.0",
+  "description": "Use the SDLC software testing guidance to design tests, review a suite, or document a defect.",
+  "license": "MIT",
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "skills/testing"
+  },
+  "standalone": false,
+  "recommendedPacks": [
+    "@craigsmitham/packs/sdlc"
+  ],
+  "keywords": [
+    "testing",
+    "test-design",
+    "test-suite-quality",
+    "defect-reporting"
+  ]
+}

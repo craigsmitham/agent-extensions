@@ -41,7 +41,8 @@
     "refresh": "workspace",
     "simplify": "workspace",
     "git-tidy": "workspace",
-    "delivery": "workspace"
+    "delivery": "workspace",
+    "testing": "workspace"
   },
   "rules": {
     "use-effect": {

@@ -27,6 +27,8 @@ Verification runs throughout delivery. Choose the fastest path to a confirmed ch
 axm install @craigsmitham/packs/sdlc
 ```
 
+Ask “Which of these checkout tests catch the same failure?” or invoke `$testing` to review the suite using the [testing guidance](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/index.md).
+
 Ask “Can this change land?” or “Ship this fix” and the model can invoke the **delivery** skill directly. Calling `$delivery` uses the same behavior. Use its two named modes to work on the delivery process itself.
 
 - `$delivery assess our path to production` traces a real change. Read the overall summary, scan **Implement → Land → Release → Confirm**, then choose an action beside a numbered finding. Each finding shows the current measure or state, what is acceptable, and the target for improvement. [Example assessment](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/release-engineering/guides/assessing-the-path-to-production.md#example-assessment)
@@ -35,6 +37,10 @@ Ask “Can this change land?” or “Ship this fix” and the model can invoke 
 Ordinary requests such as “Where are releases waiting?” and “Speed up our pre-push checks” work too.
 
 The shared knowledge bundle supports lookup by activity or by discipline. It covers business analysis, requirements engineering, architecture and design, software testing, release engineering, software operations, and project management. [Knowledge index](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/index.md)
+
+## Upgrade from SDLC 1.x
+
+In saved testing lookups, change `@craigsmitham/knowledge/sdlc#software-testing/` to `@craigsmitham/knowledge/sdlc#testing/`. For the browser reference, the full new lookup is `@craigsmitham/knowledge/sdlc#testing/browser-test-evidence` (formerly `software-testing/writing-browser-test-evidence`).
 
 ## Upgrade from software-engineering
 
@@ -46,8 +52,8 @@ axm install @craigsmitham/packs/sdlc
 axm knowledge concepts get '@craigsmitham/knowledge/sdlc#release-engineering/foundations/delivering-a-software-change'
 ```
 
-If you installed the knowledge bundle directly, install `@craigsmitham/knowledge/sdlc`, verify the lookup above, then uninstall `@craigsmitham/knowledge/software-engineering`. In direct concept references, change the bundle identity to `@craigsmitham/knowledge/sdlc` and keep the path after `#`. Check `axm list` for separately installed copies or pins of `delivery`. The SDLC pack needs `delivery` 0.3.x. If your workspace enforces a minimum release age, wait for the new releases to become eligible or add `--ignore-release-age` to the install command to use them immediately.
+If you installed the knowledge bundle directly, install `@craigsmitham/knowledge/sdlc`, verify the lookup above, then uninstall `@craigsmitham/knowledge/software-engineering`. In direct concept references, change the bundle identity to `@craigsmitham/knowledge/sdlc` and use the testing prefix above for testing concepts. Check `axm list` for separately installed copies or pins of `delivery`. The SDLC pack needs `delivery` 0.3.x. If your workspace enforces a minimum release age, wait for the new releases to become eligible or add `--ignore-release-age` to the install command to use them immediately.
 
 ## License
 
-The pack and skill use MIT. The knowledge bundle identifies the Creative Commons licenses for each section.
+The pack and both skills use MIT. The knowledge bundle identifies the Creative Commons licenses for each section.

@@ -16,7 +16,7 @@ The two editorial benchmarks were [How explainers build understanding](../knowle
 | [release-engineering](../knowledge/sdlc/src/release-engineering/index.md) | 0 | 0 | 0 |
 | [requirements-engineering](../knowledge/sdlc/src/requirements-engineering/index.md) | 2 | 2 | 0 |
 | [software-operations](../knowledge/sdlc/src/software-operations/index.md) | 1 | 1 | 0 |
-| [software-testing](../knowledge/sdlc/src/software-testing/index.md) | 1 | 1 | 0 |
+| [testing](../knowledge/sdlc/src/testing/index.md) | 1 | 1 | 0 |
 | **Total** | **42** | **28** | **14** |
 
 ## What changed
@@ -102,7 +102,7 @@ The two editorial benchmarks were [How explainers build understanding](../knowle
 
 | Page and question | Answer | Supporting passage |
 | --- | --- | --- |
-| **Defects and Defect Reports** · Defect triage lead — Why can one duplicate-receipt report close before a fix ships for the other? | Two addresses forwarding to one inbox explain one report under the documented rule. Two messages sent to one address after a retry violate that rule and require separate evidence of correction. | [“The second report came from an account configured with two addresses. One receipt went to each.”](../knowledge/sdlc/src/software-testing/foundations/defects-and-defect-reports.md#when-the-symptom-becomes-a-discrepancy) |
+| **Defects and Defect Reports** · Defect triage lead — Why can one duplicate-receipt report close before a fix ships for the other? | Two addresses forwarding to one inbox explain one report under the documented rule. Two messages sent to one address after a retry violate that rule and require separate evidence of correction. | [“The second report came from an account configured with two addresses. One receipt went to each.”](../knowledge/sdlc/src/testing/foundations/defects-and-defect-reports.md#when-the-symptom-becomes-a-discrepancy) |
 
 ## Sources and limits
 
@@ -112,7 +112,7 @@ The ISO review checked the licensed 2018 edition. The page provides clause locat
 
 The checklist studies provide evidence in their original settings. Near transfer in a worked-example experiment leaves the result of the proposed museum exercise open. The copper-bowl account retains McGee’s distinction between his observations and his later theory of how metals affect the foam. The Bluebird story is the authors’ fictional case. [Learning checklist](../knowledge/docs/src/explainers/learning-checklist.md) · [Explanation](../knowledge/docs/src/explainers/explanation.md) · [Pattern collection](../knowledge/docs/src/explainers/pattern-collection.md)
 
-The incident and defect pages explain this bundle’s conventions using the current templates and earlier, commit-pinned guides. Local policy determines real authority to close an incident or dispose of a report. [Incident policy and records](../knowledge/sdlc/src/software-operations/foundations/incident-policy-and-records.md) · [Defects and defect reports](../knowledge/sdlc/src/software-testing/foundations/defects-and-defect-reports.md)
+The incident and defect pages explain this bundle’s conventions using the current templates and earlier, commit-pinned guides. Local policy determines real authority to close an incident or dispose of a report. [Incident policy and records](../knowledge/sdlc/src/software-operations/foundations/incident-policy-and-records.md) · [Defects and defect reports](../knowledge/sdlc/src/testing/foundations/defects-and-defect-reports.md)
 
 Comparative pages keep tables where a reader needs to weigh alternatives, and Wardley’s catalogs retain their attribution and section addresses. The pages that already answered their reader’s question kept their existing form.
 

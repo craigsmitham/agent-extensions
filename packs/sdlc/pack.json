@@ -1,12 +1,13 @@
 {
   "$schema": "https://axm.sh/schemas/pack.schema.json",
   "owner": "@craigsmitham",
-  "version": "1.0.1",
-  "description": "Software development lifecycle knowledge and a delivery skill for shipping changes, assessing the path to production, and improving it.",
+  "version": "2.0.0",
+  "description": "Software development lifecycle knowledge and skills for testing software, delivering changes, and improving the path to production.",
   "keywords": [
     "software-engineering",
     "software-delivery",
-    "release-engineering"
+    "release-engineering",
+    "testing"
   ],
   "repository": {
     "type": "git",
@@ -18,7 +19,8 @@
   "type": "pack",
   "name": "sdlc",
   "dependencies": {
-    "@craigsmitham/knowledge/sdlc": "^1.0.0",
-    "@craigsmitham/skills/delivery": "^0.3.0"
+    "@craigsmitham/knowledge/sdlc": "^2.0.0",
+    "@craigsmitham/skills/delivery": "^0.3.0",
+    "@craigsmitham/skills/testing": "^0.1.0"
   }
 }

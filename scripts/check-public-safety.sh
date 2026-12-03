@@ -172,6 +172,7 @@ expected=(
   skills/spot-spew
   skills/stabilize
   skills/temporal-dates
+  skills/testing
   subagents/researcher
 )
 
