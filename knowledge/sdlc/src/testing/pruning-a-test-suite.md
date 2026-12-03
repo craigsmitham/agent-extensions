@@ -13,11 +13,31 @@ sources:
 
 # Pruning a test suite
 
-Start with one cluster of tests that costs time to run, diagnose, or update. Pick a candidate and ask **what change could make the product wrong while every remaining test still passes?** Look at the setup, stimulus, and assertions together. Two tests can execute the same lines while checking different results. One may also give a developer an answer before merge while the other first runs after deployment.
+## Objective
 
-Use the general checklist and the section for the candidate’s scope. Apply a specialist checklist when the test protects a contract, compares a baseline, or starts from an older version. A useful cut can be one assertion, one data row, or one expensive execution of a test. For a broader assessment of the suite, use the [test-suite quality criteria](test-suite-quality.md).
+Reduce the effort it takes to decide whether a change is fit to ship while preserving the suite’s ability to expose failures that matter. Start with one cluster of tests that costs time to run, diagnose, or update. Ask **what change could make the product wrong while every remaining test still passes?**
+
+## Desired outcomes
+
+- **Timely detection.** A consequential regression still fails a check in time for someone to act, whether that means correcting a change before merge or stopping a rollout.
+- **Lower maintenance effort.** A behavior-preserving refactor requires fewer edits to expectations. When a business rule changes, its authoritative examples are easy to find and update.
+- **Clearer failures.** The result tells a maintainer which promise broke and helps locate the cause. Keep a second failure signal when it adds useful information, such as the consequence visible to a customer.
+- **Savings that address the original problem.** Judge the cut by what prompted the review, such as time waiting for CI, time spent diagnosing failures, or the number of baselines that need inspection. Counting deleted tests tells you how much the suite shrank.
+
+## Guiding principles
+
+1. **Start with the promise.** Identify who relies on the behavior, under which conditions, and what failure the test would reveal. A decision to retire the promise can justify removing its last test. An unfamiliar promise calls for investigation.
+2. **Compare what each check contributes.** Trace the setup, action, boundary, and observed result. A unit test can pinpoint an incorrect price before merge. A checkout test can catch the correct price being lost on the way to the customer. Both can earn their cost.
+3. **Make the smallest cut that achieves the benefit.** Remove a brittle assertion, a redundant data row, or an unnecessary browser run when that resolves the problem. Keep the rest of the test if it still serves a purpose.
+4. **Preserve the knowledge people use.** Before consolidating a boundary example, an incident reproducer, or an executable specification, check that the next maintainer can still find the rule and understand why the case exists.
+5. **Match verification effort to the consequence of being wrong.** Inspection may settle whether two identical rows are interchangeable. Replacing the only upgrade test for a populated database warrants stronger evidence, such as showing that the surviving check detects a known data-loss defect.
+6. **Make lost protection explicit.** If a proposed cut leaves a supported behavior unchecked, name the failure that could now escape and the saving the cut would buy. The person responsible for that behavior can decide whether to accept the risk.
+
+**When to stop.** A review is complete when it answers the question that prompted it. Keeping every test is a valid outcome if each earns its cost. For a broader assessment, use the [test-suite quality criteria](test-suite-quality.md).
 
 ## General checklist
+
+Start here, then use the section for the candidate’s scope and any specialist checklist that applies.
 
 - [ ] **Retired behavior.** Find the decision that retired the feature, input format, or support promise. Check remaining entry points and existing users or stored data. An old writer may be gone while its files still need to open.
 - [ ] **Duplicate evidence.** Name the surviving test. Compare its starting state, action, real dependencies, and observed result with the candidate’s. Keep a second check when it catches a distinct failure, provides needed independent verification, or gives an earlier decision useful feedback.
@@ -86,4 +106,11 @@ Suppose a refund is available through day 14. Four tests with otherwise identica
 
 For a real cut, use the original defect, a small reversible change, or a known-bad fixture when the overlap is uncertain. Check that the retained test fails for the intended reason and passes once correct behavior is restored. For a retired obligation, point to the support or product decision that ended it. Remove fixtures, baselines, and setup that lost their last user, then run the affected suite through its usual entry point.
 
-A review finding should let a maintainer locate the candidate, see the proposed action, and inspect the surviving evidence or retirement decision. If the outcome depends on an unknown consumer, an unexplained failure, or an untried replacement, record that open question. If the cut was meant to save CI time, compare like runs after the change.
+A review finding should let a maintainer locate the candidate, see the proposed action, and inspect the surviving evidence, retirement decision, or explicit acceptance of a gap. If the outcome depends on an unknown consumer, an unexplained failure, or an untried replacement, record that open question. If the cut was meant to save CI time, compare like runs after the change.
+
+## Evidence for a pruning PR
+
+- **Measured benefit.** Name who bears the cost, when they incur it, and the unit the cut improves. Six fewer database resets per run is a verifiable saving. A claim about faster PR feedback also needs a measurement on the path that determines completion time.
+- **Reproducible comparison.** Give the base and candidate revisions, commands, workload, and relevant runner or cache conditions. For a timing claim, alternate comparable runs and report sample count, median, and spread. For maintenance effort, replay a representative edit and count the expectations or baselines it touches. Label inconclusive differences.
+- **Retained protection.** Name the failure, the boundary where it appears, and the surviving check or retirement decision. Show how you verified that conclusion and report the final checks on the candidate. Identify any open question or accepted loss of protection.
+- **Post-merge follow-up.** Say where to check the predicted saving on comparable runs or future edits. Record any restored test or missed regression attributable to the cut. Where verification itself was expensive, include the observed cost so the next reviewer can judge the payback.
