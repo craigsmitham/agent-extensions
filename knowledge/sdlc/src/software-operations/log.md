@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-08
+
+- Added [Naming scheduled jobs](naming-scheduled-jobs.md) for reviewing job names and verifying renames.
+
 ## 2026-11-22
 
 - Reworked the incident explainer around a shift handoff and the evidence that supports closure.
