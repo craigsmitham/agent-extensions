@@ -2,6 +2,8 @@
 
 ## 2026-12-08
 
+- Added [Reporting scheduled job outcomes](reporting-scheduled-job-outcomes.md) for run history and operator notifications.
+
 - Added [Naming scheduled jobs](naming-scheduled-jobs.md) for reviewing job names and verifying renames.
 
 ## 2026-11-22
