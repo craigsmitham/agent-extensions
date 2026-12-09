@@ -2,9 +2,9 @@
   "$schema": "https://axm.sh/schemas/skill.schema.json",
   "owner": "@craigsmitham",
   "type": "skill",
-  "name": "spot-spew",
-  "version": "0.2.2",
-  "description": "Finds opportunities to release engineering capacity through elimination, capability substitution, idiomatic simplification, and consolidation that reduce total maintenance burden while preserving live obligations and domain meaning",
+  "name": "spot-sprawl",
+  "version": "0.3.0",
+  "description": "Find avoidable work in maintaining code, configuration, infrastructure, and delivery tooling. Recommend the changes that would save the most upkeep while preserving what people rely on.",
   "keywords": [
     "code review",
     "maintenance burden",
@@ -19,7 +19,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/craigsmitham/agent-extensions",
-    "directory": "skills/spot-spew"
+    "directory": "skills/spot-sprawl"
   },
   "homepage": "https://github.com/craigsmitham/agent-extensions",
   "license": "MIT"

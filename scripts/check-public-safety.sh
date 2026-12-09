@@ -169,7 +169,7 @@ expected=(
   skills/research
   skills/reuse
   skills/simplify
-  skills/spot-spew
+  skills/spot-sprawl
   skills/stabilize
   skills/temporal-dates
   skills/testing

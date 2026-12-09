@@ -37,7 +37,7 @@ and are not published from this repository.
 | [`okf`](./skills/okf/README.md) | Author and validate Open Knowledge Format v0.2 bundles | `axm install @craigsmitham/skills/okf` |
 | `devops-docs` | Set up, discover, author, and maintain engineering and operations documentation | `axm install @craigsmitham/skills/devops-docs` |
 | `improve-whatever` | Evidence-based evaluation through the lens of Philippians 4:8–9 | `axm install @craigsmitham/skills/improve-whatever` |
-| `spot-spew` | Finds opportunities to release engineering capacity through elimination, capability substitution, idiomatic simplification, and consolidation that reduce total maintenance burden while preserving live obligations and domain meaning | `axm install @craigsmitham/skills/spot-spew` |
+| `spot-sprawl` | Finds avoidable maintenance work and ranks changes by the upkeep they would save | `axm install @craigsmitham/skills/spot-sprawl` |
 | [`generalize`](./skills/generalize/README.md) | Generalize a codebase or a specified part to support a broader, coherent family of cases. | `axm install @craigsmitham/skills/generalize` |
 
 ## Layout

@@ -33,7 +33,7 @@ supported findings from investigation candidates. It makes assessed and
 unassessed areas visible and accepts that no intervention may be justified.
 It does not modify the subject, create tickets, or start implementation.
 
-`spot-spew` remains a narrower assessment of avoidable maintenance burden.
+`spot-sprawl` remains a narrower assessment of avoidable maintenance burden.
 `assess` applies compatible evidence requirements across a broader health
 scope. Neither requires the other to be installed.
 
