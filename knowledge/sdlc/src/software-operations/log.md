@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-09
+
+- Added evidence, recommended actions, decision ownership and notification transitions to [Reporting scheduled job outcomes](reporting-scheduled-job-outcomes.md).
+
 ## 2026-12-08
 
 - Added [Reporting scheduled job outcomes](reporting-scheduled-job-outcomes.md) for run history and operator notifications.
