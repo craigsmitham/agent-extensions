@@ -5,15 +5,15 @@ with guides and patterns on choices such as when to split a skill, scope an inst
 or use a hook.
 
 ```sh
-axm install @agentxm/packs/axe
+axm install @agentxm/packs/agent-extension-engineering
 ```
 
-Start with `$axe ./skills/quality` to review a skill or
-`$axe design a way to remind contributors to run package checks`
+Start with `$agent-extension-engineering ./skills/quality` to review a skill or
+`$agent-extension-engineering design a way to remind contributors to run package checks`
 to design an extension. Use `create`, `revise`, or `verify` when you want an
 authored draft, a bounded change, or evidence about behavior.
 
-Ask “How should our agents use our fulfillment team's vocabulary?” AXE opens
+Ask “How should our agents use our fulfillment team's vocabulary?” Agent Extension Engineering opens
 the Domain glossary pattern, which shows where to put the definitions and
 how a customer-update skill can use them. Asking what “open agent” means
 takes you to the term in the shared glossary.
@@ -30,7 +30,7 @@ acquired from elsewhere. “Does our release pack provide the promised first
 use?” starts from what a clean consumer gets by installing the pack.
 
 “Review our AXM setup for a new contributor” follows a task from the shared
-configuration to the contributor's host. AXE assesses whether the arrangement
+configuration to the contributor's host. Agent Extension Engineering assesses whether the arrangement
 serves that task. “How should we handle extension drift after a branch switch?”
 helps the team decide when to report drift, when to reconcile, and how to verify
 the result in the contributor’s host. The AXM skill and CLI supply workspace state and handle

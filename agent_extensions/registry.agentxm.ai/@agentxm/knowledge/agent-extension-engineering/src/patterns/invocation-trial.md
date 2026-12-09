@@ -73,14 +73,14 @@ observation when comparing a named invocation with its paraphrase.
 ### Try a name shared by different extension types
 
 Use a workspace with a skill, a knowledge bundle, and a pack all named
-`docs`. Start with `$axe review docs`. Inspect the opening message and the
+`docs`. Start with `$agent-extension-engineering review docs`. Inspect the opening message and the
 order of the tool calls. The agent may look up identities. It should present
 all three qualified candidates and wait before naming one as the review
 target or reading its contents.
 
 Reply “the knowledge bundle.” Check that the agent resumes the review on that
 exact identity without asking for the task again. In a fresh session, try
-`$axe review the docs skill`. With one matching skill, it should proceed
+`$agent-extension-engineering review the docs skill`. With one matching skill, it should proceed
 directly. Record premature selection on the ambiguous case and unnecessary
 clarification on the qualified case separately.
 

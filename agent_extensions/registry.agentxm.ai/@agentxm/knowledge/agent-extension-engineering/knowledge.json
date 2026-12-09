@@ -1,8 +1,8 @@
 {
   "$schema": "https://axm.sh/schemas/knowledge.schema.json",
   "owner": "@agentxm",
-  "name": "axe",
-  "version": "0.3.0",
+  "name": "agent-extension-engineering",
+  "version": "0.4.0",
   "type": "knowledge",
   "format": {
     "name": "okf",
@@ -14,7 +14,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/agentxm/axm",
-    "directory": "knowledge/axe"
+    "directory": "knowledge/agent-extension-engineering"
   },
   "keywords": [
     "agent-extensions",
@@ -25,7 +25,7 @@
     "packs"
   ],
   "recommendedPacks": [
-    "@agentxm/packs/axe"
+    "@agentxm/packs/agent-extension-engineering"
   ],
   "standalone": true
 }

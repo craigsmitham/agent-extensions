@@ -262,7 +262,7 @@ if jq -e --argjson expected_count "${#expected[@]}" '
       ((.source | startswith("agentxm:@agentxm/skills/axm")) or
        .source == "bundled")) or
     (.type == "packs" and
-      (.key == "axe" or
+      (.key == "agent-extension-engineering" or
        .key == "agent-engineering" or
        .key == "context-engineering" or
        .key == "harness-engineering" or

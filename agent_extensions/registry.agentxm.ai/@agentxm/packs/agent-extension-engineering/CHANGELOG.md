@@ -1,5 +1,9 @@
 # Agent Extension Engineering changes
 
+## 0.4.0
+
+The pack, skill, and knowledge bundle are published as `agent-extension-engineering` at 0.4.0. Install `@agentxm/packs/agent-extension-engineering` and invoke `$agent-extension-engineering`. For an existing `axe` pack installation, preview the replacement with `axm migrate @agentxm/packs/axe --preview`.
+
 ## 0.3.1
 
 Documented the two-step migration from pack 0.2.0 when its skill pin conflicts
@@ -72,8 +76,8 @@ host-dependent skill activation advice and AXM requirements. The collection
 continues to exclude agent-runtime engineering and MCP server implementation.
 No executable helpers, credentials, or external-action authority are added.
 
-The repository retains a bounded before/after evaluation of the AXM core and
-optional authoring routes under `skills/axm/evals/2026-10-30/`. These are independent
+A bounded before/after evaluation of the AXM core and optional authoring routes
+is recorded at [`skills/axm/evals/2026-10-30/`](https://github.com/agentxm/axm/tree/b9198b243059008a44ee71f98c1f334ba1395dae/skills/axm/evals/2026-10-30). These are independent
 agent authoring and planning exercises with synthetic inputs, not automatic host
 activation rates, portability results, or a claim that the pack improves all tasks.
 

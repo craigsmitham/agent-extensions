@@ -1,5 +1,5 @@
 ---
-name: axe
+name: agent-extension-engineering
 description: >-
   Routes requests to design, create, revise, review, audit, or remediate agent
   extensions to focused knowledge guidance: skills and SKILL.md, scoped
@@ -12,17 +12,17 @@ description: >-
   installed extension, or package management alone.
 ---
 
-# AXE · Agent Extension Engineering
+# Agent Extension Engineering
 
-Select guidance from `@agentxm/knowledge/axe`, the
-required sibling in `@agentxm/packs/axe`. Resolve it
+Select guidance from `@agentxm/knowledge/agent-extension-engineering`, the
+required sibling in `@agentxm/packs/agent-extension-engineering`. Resolve it
 through the active host or extension manager. With AXM, use
-`axm knowledge concepts get '@agentxm/knowledge/axe#<concept>'`.
+`axm knowledge concepts get '@agentxm/knowledge/agent-extension-engineering#<concept>'`.
 
 ## Interpret the request
 
 Accept a named invocation or an ordinary request. Use the same operation, target,
-and focus for equivalent wording. In `$axe [operation] [target or brief]`,
+and focus for equivalent wording. In `$agent-extension-engineering [operation] [target or brief]`,
 the operation sets the deliverable.
 
 | Operation | Deliverable                                                                                                             |
@@ -111,8 +111,8 @@ Choose an approach that fits the user's purpose, evidence, and authority.
 Prescribe a method when the outcome depends on it. Review alone is
 read-only; remediation includes assessment, authorized changes, and closure
 verification. Use the existing manager workflow for canonical ownership,
-scaffolding, workspace state, projections, and distribution. With AXM, compose
-with the `axm` skill and current CLI help for those operations.
+scaffolding, workspace state, projections, and distribution. With AXM, use its
+current CLI help for those operations.
 
 Report the selected routes, evidence, and material limits briefly. Follow the
 review guide for coverage, findings, and follow-up choices. Wait for the

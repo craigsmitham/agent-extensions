@@ -64,7 +64,7 @@
     "research": "workspace",
     "sdlc": "workspace",
     "software-maintenance": "workspace",
-    "axe": "agentxm:@agentxm/packs/axe"
+    "agent-extension-engineering": "agentxm:@agentxm/packs/agent-extension-engineering"
   },
   "owner": "@craigsmitham"
 }
