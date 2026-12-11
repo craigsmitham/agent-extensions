@@ -48,6 +48,10 @@
     "use-effect": {
       "source": "workspace",
       "enabled": false
+    },
+    "minimize-conceptual-complexity": {
+      "source": "workspace",
+      "enabled": false
     }
   },
   "knowledge": {

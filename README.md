@@ -12,11 +12,17 @@ and are not published from this repository.
 
 | Pack | Purpose | Install |
 | --- | --- | --- |
-| [`software-maintenance`](./packs/software-maintenance/README.md) | Seven standalone skills for explicit maintenance: assess, stabilize, refresh, prune, simplify, modularize, and improve. | `axm install @craigsmitham/packs/software-maintenance` |
+| [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and seven explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
 | `effect` | Effect v4 guidance: a rule requiring v4 conventions plus a knowledge bundle of twenty-four concise topic checklists | `axm install @craigsmitham/packs/effect` |
 | [`docs`](./packs/docs/README.md) | Write, organize, and review documentation across domains in software engineering workspaces | `axm install @craigsmitham/packs/docs` |
 | `research` | Fresh-context, read-only research framing and evidence gathering with inspectable uncertainty | `axm install @craigsmitham/packs/research` |
-| [`sdlc`](./packs/sdlc/README.md) | Software development lifecycle knowledge and skills for testing software, delivering changes, and improving the path to production | `axm install @craigsmitham/packs/sdlc` |
+| [`sdlc`](./packs/sdlc/README.md) | Software development lifecycle knowledge, a rule for simpler designs and skills for testing and delivering software. | `axm install @craigsmitham/packs/sdlc` |
+
+## Standalone rules
+
+[Minimize conceptual complexity](./rules/minimize-conceptual-complexity/README.md) guides
+everyday software changes. Install just the rule with
+`axm install @craigsmitham/rules/minimize-conceptual-complexity`.
 
 ## Standalone skills
 
@@ -26,7 +32,7 @@ and are not published from this repository.
 | [`assess`](./skills/assess/README.md) | Assess maintenance health and prioritize worthwhile interventions in a codebase or specified scope; assessment only. | `axm install @craigsmitham/skills/assess` |
 | [`stabilize`](./skills/stabilize/README.md) | Stabilize a codebase or specified scope by correcting failures and material weaknesses in behavior or engineering feedback. | `axm install @craigsmitham/skills/stabilize` |
 | [`refresh`](./skills/refresh/README.md) | Refresh a codebase or specified scope to remain supportable as dependencies, platforms, toolchains, and external contracts evolve. | `axm install @craigsmitham/skills/refresh` |
-| [`simplify`](./skills/simplify/README.md) | Simplify retained software capabilities through more direct implementation, suitable reuse, and appropriate consolidation. | `axm install @craigsmitham/skills/simplify` |
+| [`simplify`](./skills/simplify/README.md) | Simplify a supported capability by reducing the concepts a contributor must understand and the decisions they must change in multiple places. | `axm install @craigsmitham/skills/simplify` |
 | [`align`](./skills/align/README.md) | Align a codebase or a specified part with supplied or identified requirements and guidance. | `axm install @craigsmitham/skills/align` |
 | [`reconcile`](./skills/reconcile/README.md) | Reconcile a repository or a specified part by resolving unnecessary duplication and unintended divergence in its content. | `axm install @craigsmitham/skills/reconcile` |
 | [`modularize`](./skills/modularize/README.md) | Modularize a codebase or a specified part around cohesive responsibilities that can evolve independently. | `axm install @craigsmitham/skills/modularize` |

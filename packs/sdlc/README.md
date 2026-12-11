@@ -27,6 +27,12 @@ Verification runs throughout delivery. Choose the fastest path to a confirmed ch
 axm install @craigsmitham/packs/sdlc
 ```
 
+The [Minimize conceptual complexity rule](https://github.com/craigsmitham/agent-extensions/tree/main/rules/minimize-conceptual-complexity)
+guides design and implementation through the workspace instructions. For
+example, when adding an export format, look for an existing owner of field
+selection. Use the testing skill to check that each format still enforces its
+own constraints.
+
 Ask “Which of these checkout tests catch the same failure?” or invoke `$testing` to review the suite using the [testing guidance](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/index.md).
 
 Ask “Can this change land?” or “Ship this fix” and the model can invoke the **delivery** skill directly. Calling `$delivery` uses the same behavior. Use its two named modes to work on the delivery process itself.

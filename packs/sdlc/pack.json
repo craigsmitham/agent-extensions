@@ -1,8 +1,8 @@
 {
   "$schema": "https://axm.sh/schemas/pack.schema.json",
   "owner": "@craigsmitham",
-  "version": "2.0.0",
-  "description": "Software development lifecycle knowledge and skills for testing software, delivering changes, and improving the path to production.",
+  "version": "2.1.0",
+  "description": "Software development lifecycle knowledge, a rule for simpler designs and skills for testing and delivering software.",
   "keywords": [
     "software-engineering",
     "software-delivery",
@@ -21,6 +21,7 @@
   "dependencies": {
     "@craigsmitham/knowledge/sdlc": "^2.0.0",
     "@craigsmitham/skills/delivery": "^0.3.0",
-    "@craigsmitham/skills/testing": "^0.1.0"
+    "@craigsmitham/skills/testing": "^0.1.0",
+    "@craigsmitham/rules/minimize-conceptual-complexity": "^0.1.0"
   }
 }

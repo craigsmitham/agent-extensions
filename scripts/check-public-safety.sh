@@ -151,6 +151,7 @@ expected=(
   packs/research
   packs/sdlc
   packs/software-maintenance
+  rules/minimize-conceptual-complexity
   rules/use-effect
   skills/align
   skills/assess
