@@ -90,14 +90,20 @@ institutional procedures are not incorporated as required workflow.
   discrepancies and exceptions. This informs evidence-supported claims and
   explicit limits on claimed alignment.
 
-## Maintenance companion
+## Install
 
-`align` remains independently installable after software-maintenance 0.2.0.
-It is no longer a member of that pack. Install it directly when this specific
-outcome is needed:
+Install `align` on its own
 
 ```bash
 axm install @craigsmitham/skills/align
+```
+
+The [software maintenance pack](https://github.com/craigsmitham/agent-extensions/tree/main/packs/software-maintenance)
+includes `align` again starting with 0.4.0. Install the pack for seven other
+maintenance skills and a standing rule to minimize conceptual complexity.
+
+```bash
+axm install @craigsmitham/packs/software-maintenance
 ```
 
 ## License
