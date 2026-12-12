@@ -13,7 +13,7 @@ and are not published from this repository.
 | Pack | Purpose | Install |
 | --- | --- | --- |
 | [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and seven explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
-| `effect` | Effect v4 guidance: a rule requiring v4 conventions plus a knowledge bundle of twenty-four concise topic checklists | `axm install @craigsmitham/packs/effect` |
+| [`effect`](./packs/effect/README.md) | Adopt Effect v4 incrementally across TypeScript with a workspace rule and 29 design and review checklists | `axm install @craigsmitham/packs/effect` |
 | [`docs`](./packs/docs/README.md) | Write, organize, and review documentation across domains in software engineering workspaces | `axm install @craigsmitham/packs/docs` |
 | `research` | Fresh-context, read-only research framing and evidence gathering with inspectable uncertainty | `axm install @craigsmitham/packs/research` |
 | [`sdlc`](./packs/sdlc/README.md) | Software development lifecycle knowledge, a rule for simpler designs and skills for testing and delivering software. | `axm install @craigsmitham/packs/sdlc` |
