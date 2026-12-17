@@ -28,7 +28,7 @@
   "dependencies": {
     "@craigsmitham/skills/assess": ">=0.2.0",
     "@craigsmitham/skills/align": ">=0.2.0",
-    "@craigsmitham/skills/stabilize": ">=0.1.0",
+    "@craigsmitham/skills/stabilize": ">=0.2.0",
     "@craigsmitham/skills/refresh": ">=0.1.0",
     "@craigsmitham/skills/prune": ">=0.2.0",
     "@craigsmitham/skills/simplify": ">=0.2.0",

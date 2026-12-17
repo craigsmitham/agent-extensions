@@ -10,6 +10,10 @@ Updates `align` (>=0.2.0) to distinguish mandatory requirements from
 recommendations and examples. Alignment preserves permitted variation
 and makes exceptions and remaining discrepancies explicit.
 
+Updates `stabilize` (>=0.2.0) to define dependable behavior, resilience,
+and trustworthy feedback. Evidence distinguishes a durable correction
+from temporary containment and makes remaining risks explicit.
+
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
 while preserving existing guarantees. The pack includes nine explicitly
 invoked skills and the existing rule. Each skill remains available on its own.
