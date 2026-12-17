@@ -3,7 +3,7 @@
   "owner": "@craigsmitham",
   "type": "skill",
   "name": "generalize",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Generalize a codebase or a specified part to support a broader, coherent family of cases.",
   "keywords": [
     "generalization",
@@ -18,5 +18,8 @@
   },
   "homepage": "https://github.com/craigsmitham/agent-extensions",
   "license": "MIT",
-  "standalone": true
+  "standalone": true,
+  "recommendedPacks": [
+    "@craigsmitham/packs/software-maintenance"
+  ]
 }

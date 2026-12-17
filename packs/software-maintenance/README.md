@@ -1,6 +1,6 @@
 # Software maintenance
 
-A standing rule to minimize conceptual complexity and eight explicitly invoked skills for software maintenance.
+A standing rule to minimize conceptual complexity and nine explicitly invoked skills for software maintenance.
 
 Keep software dependable, supportable, understandable, and economical to change
 by selecting worthwhile maintenance, preserving live obligations, and verifying
@@ -29,7 +29,7 @@ axm install @craigsmitham/skills/modularize
 
 ## Choose an outcome
 
-All eight skill identities are under `@craigsmitham/skills/`.
+All nine skill identities are under `@craigsmitham/skills/`.
 
 | Skill | Choose it when… | Desired outcome |
 | --- | --- | --- |
@@ -40,13 +40,15 @@ All eight skill identities are under `@craigsmitham/skills/`.
 | `prune` | Elements no longer justify their continued presence. | A smaller, coherent system that preserves remaining obligations. |
 | `simplify` | Retained capabilities require unnecessarily burdensome machinery. | Less total maintenance burden through direct implementation, suitable reuse, or consolidation. |
 | `modularize` | Responsibilities are entangled and changes spread across unrelated concerns. | Cohesive responsibilities that can evolve independently. |
+| `generalize` | An assumption prevents a capability from serving a related case. | A broader range of uses with the guarantees existing callers rely on. |
 | `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain supported by comparison with a relevant baseline. |
 
 Stabilization restores dependable behavior or feedback; improvement advances a
 selected quality. Refresh responds to an evolving environment. Pruning removes
 expendable elements, simplification reduces the burden of retained capabilities,
-and modularization improves independent change. Their techniques may overlap;
-the requested outcome determines scope and completion.
+and modularization improves independent change. Generalization lets a
+capability serve more cases. The requested outcome determines which skill
+to use and when the work is complete.
 
 ## Ask for opportunities or action
 
@@ -64,6 +66,7 @@ in an opportunity question does not authorize edits.
 | `What could we safely $prune from our legacy import pipeline?` | `$prune the retired importer and its exclusive supporting machinery` |
 | `Where could we $simplify our configuration system?` | `$simplify the configuration system while preserving supported overrides` |
 | `What opportunities do we have to $modularize the billing area of our app?` | `$modularize billing so pricing changes remain independent of delivery details` |
+| `What assumptions make it hard to $generalize billing for quarterly plans?` | `$generalize billing to support monthly and quarterly plans` |
 | `How could we $improve the importer's memory use?` | `$improve the importer's memory use without sacrificing required throughput` |
 
 Each skill requires explicit invocation. Codex receives
@@ -98,13 +101,12 @@ skills' behavioral effectiveness or guarantee codebase health.
 
 ## Companion skills and migration
 
-`reconcile`, `reuse`, and `generalize` remain independently available.
-Use `reconcile` to resolve differences in meaning, `reuse` to adopt an existing
-capability, and `generalize` to support additional concrete cases.
+Use `reconcile` to resolve differences in meaning and `reuse` to adopt an
+existing capability.
 `spot-sprawl` remains a narrower assessment of avoidable maintenance burden.
 These companions are not dependencies of this pack.
 
-Version 0.4.0 restores `align` after its removal in 0.2.0. See the
+Version 0.5.0 restores `generalize`, following `align` in 0.4.0. See the
 [changelog](CHANGELOG.md) for exact membership and retention instructions.
 Existing direct installations can retain companion skills independently of
 pack membership. The discipline packs and their knowledge remain separately
@@ -129,8 +131,7 @@ This is an original synthesis of complementary practices:
 The original pack drew organizational inspiration from
 [Peter Drucker's renewal practices](https://drucker.institute/wp-content/uploads/2018/08/Reading_Drucker-on-Creating-an-Innovative-Culture.pdf).
 That inspiration remains relevant to purposeful abandonment and improvement.
-The eight-skill composition and sequencing are this pack's design, not a
-framework attributed to Drucker or an empirically established optimal set.
+The choice and ordering of skills reflect this pack's design.
 Each skill’s README explains its own sources and their limits.
 
 ## License

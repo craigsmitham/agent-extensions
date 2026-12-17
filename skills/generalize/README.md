@@ -2,12 +2,17 @@
 
 Generalize a codebase or a specified part to support a broader, coherent family of cases.
 
-The skill helps identify the assumption that makes an intended case hard to
-express. For example, monthly and quarterly billing share the concept of a
-billing period. A fixed one-month interval can prevent the same operation
-from serving both. Weigh the benefit of supporting both schedules against
-what callers would need to configure, then verify a change by exercising
-both schedules through their usual entry points. [Skill instructions](src/SKILL.md)
+Install the [skill](src/SKILL.md) on its own.
+
+```bash
+axm install @craigsmitham/skills/generalize
+```
+
+Try `$generalize billing to support monthly and quarterly plans`. If billing
+assumes every period lasts one month, the calculation can use the plan's
+billing period. Existing monthly callers keep their defaults. Evidence from
+both plans should show that invoices cover the correct dates and that each
+period is billed once.
 
 ## Usage
 
@@ -44,6 +49,11 @@ quotation or a prescribed implementation of any one author's method:
   §5](https://stepanovpapers.com/genprog.pdf).** General algorithms emerge from
   concrete ones by identifying the assumptions needed for their guarantees.
   This informs the emphasis on essential properties and preserved behavior.
+- **James Dehnert and Alexander Stepanov — [Fundamentals of Generic Programming](https://www.stepanovpapers.com/DeSt98.pdf).**
+  A capability can serve more uses by requiring fewer properties of its inputs.
+- **MIT 6.031 — [Designing Specifications](https://web.mit.edu/6.031/www/sp20/classes/07-designing-specs/).**
+  Relaxing a precondition can admit new inputs while preserving the guarantees
+  callers have for inputs that were already valid.
 - **David Parnas — [Designing Software for Ease of Extension and
   Contraction](https://users.ece.utexas.edu/~perry/education/SE-Intro/parnas.pdf).**
   Program families have common aspects and meaningful variations, including
@@ -62,14 +72,14 @@ These perspectives differ in how much generality they encourage. The skill
 leaves the choice of abstraction and implementation technique to the caller
 and model.
 
-## Maintenance companion
+## Software maintenance pack
 
-`generalize` remains independently installable after software-maintenance 0.2.0.
-It is no longer a member of that pack. Install it directly when this specific
-outcome is needed:
+The [software maintenance pack](https://github.com/craigsmitham/agent-extensions/tree/main/packs/software-maintenance)
+includes `generalize` again starting with 0.5.0. The pack adds other maintenance
+skills and a standing rule to minimize conceptual complexity.
 
 ```bash
-axm install @craigsmitham/skills/generalize
+axm install @craigsmitham/packs/software-maintenance
 ```
 
 ## License

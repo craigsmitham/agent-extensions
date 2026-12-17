@@ -148,8 +148,9 @@ instructions and explanatory prose use MIT.
 ## Software generalization
 
 The `generalize` skill contains original guidance inspired by Bertrand Meyer,
-David Musser and Alexander Stepanov, David Parnas, John Ousterhout, Martin
-Fowler, and Sandi Metz. Its [package README](skills/generalize/README.md)
+David Musser, Alexander Stepanov, James Dehnert, MIT 6.031, David Parnas,
+John Ousterhout, Martin Fowler, and Sandi Metz.
+Its [package README](skills/generalize/README.md)
 links the sources and explains each contribution. No source text or code is
 vendored; the package's original instructions and explanatory prose use MIT.
 

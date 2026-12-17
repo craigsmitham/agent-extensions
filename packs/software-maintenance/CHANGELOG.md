@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+
+Restores `generalize` (>=0.2.0) for extending a capability to related cases
+while preserving existing guarantees. The pack includes nine explicitly
+invoked skills and the existing rule. Each skill remains available on its own.
+
 ## 0.4.0
 
 Restores `align` (>=0.1.2) for bringing code back into line with applicable

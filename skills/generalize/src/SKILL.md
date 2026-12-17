@@ -4,29 +4,50 @@ description: Generalize a codebase or a specified part to support a broader, coh
 disable-model-invocation: true
 ---
 
-Start with an intended case that is hard to express in the requested scope.
-Identify the assumption that gets in its way and the behavior it shares
-with the cases already supported.
+Generalization broadens the applicability of a capability by relaxing
+incidental assumptions while preserving the properties that make it useful.
 
-For opportunity questions, assess candidates and their tradeoffs without
-implementing them. For change requests, carry the requested outcome through
-implementation and verification within the authorized scope.
+## Desired outcomes
 
-Use whichever questions help identify a worthwhile generalization.
+- **Broader applicability.** The capability serves a coherent family of
+  cases, including intended uses that were previously awkward or
+  impossible to express.
 
-- Where does a caller translate its inputs into another case's vocabulary just to use the same operation?
-- Which assumption makes an intended case awkward or impossible to express?
-- What must hold across those cases, and which decisions belong to each caller?
+- **Minimal assumptions.** The capability requires only the properties
+  of its inputs and environment that its behavior and guarantees depend
+  on. Details peculiar to its original use impose no unnecessary
+  restrictions on other uses.
 
-Keep case-specific policy in its owning integrations. Shared use alone
-does not establish coherent commonality. Build on suitable existing
-capabilities, adding only the generality justified by the intended cases.
+- **Meaningful commonality.** The shared concept has a consistent meaning
+  across its uses. Its guarantees hold for every supported case.
 
-Weigh the work a generalization would save against any new choices or
-obligations callers would inherit. If the evidence favors keeping the
-cases separate, say why.
+- **Independent variation.** Decisions that differ between cases can
+  vary without disturbing what they share. Specialized behavior remains
+  local to the cases that need it.
 
-When making a change, exercise an existing case and the intended variation
-through their normal entry points. Check that existing callers retain the
-behavior they rely on and that the new case can express its own inputs
-and policy.
+- **Simplicity of use.** Common cases remain straightforward. Callers
+  can express their intent directly, without accommodating the concerns
+  of unrelated cases or supplying unnecessary choices.
+
+- **Preserved behavior.** Existing uses retain the behavior and
+  guarantees they rely on, including relevant performance characteristics.
+
+## Appropriate scope
+
+The intended uses justify the cost of the generalization. The design
+builds on suitable existing capabilities and leaves room for further
+uses without committing to speculative requirements.
+
+Keeping cases separate is a valid outcome when their differences
+outweigh the value of a shared concept.
+
+## Expected result
+
+For an opportunity question, the user receives an assessment of
+worthwhile generalizations, the assumptions they would relax, the
+uses they would enable, and their tradeoffs. The code remains unchanged.
+
+For a change request, the generalization is implemented within the
+authorized scope. Evidence from existing and newly supported cases
+through their normal entry points demonstrates that the shared
+guarantees hold and the intended differences are expressible.

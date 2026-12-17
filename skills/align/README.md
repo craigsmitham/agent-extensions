@@ -99,7 +99,7 @@ axm install @craigsmitham/skills/align
 ```
 
 The [software maintenance pack](https://github.com/craigsmitham/agent-extensions/tree/main/packs/software-maintenance)
-includes `align` again starting with 0.4.0. Install the pack for seven other
+includes `align` again starting with 0.4.0. Install the pack for other
 maintenance skills and a standing rule to minimize conceptual complexity.
 
 ```bash

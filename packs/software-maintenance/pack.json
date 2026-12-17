@@ -1,8 +1,8 @@
 {
   "$schema": "https://axm.sh/schemas/pack.schema.json",
   "owner": "@craigsmitham",
-  "version": "0.4.0",
-  "description": "A standing rule to minimize conceptual complexity and eight explicitly invoked skills for software maintenance.",
+  "version": "0.5.0",
+  "description": "A standing rule to minimize conceptual complexity and nine explicitly invoked skills for software maintenance.",
   "keywords": [
     "software maintenance",
     "codebase health",
@@ -12,6 +12,7 @@
     "pruning",
     "simplification",
     "modularity",
+    "generalization",
     "improvement",
     "explicit invocation"
   ],
@@ -32,6 +33,7 @@
     "@craigsmitham/skills/prune": ">=0.2.0",
     "@craigsmitham/skills/simplify": ">=0.2.0",
     "@craigsmitham/skills/modularize": ">=0.2.0",
+    "@craigsmitham/skills/generalize": ">=0.2.0",
     "@craigsmitham/skills/improve": ">=0.2.0",
     "@craigsmitham/rules/minimize-conceptual-complexity": "^0.1.0"
   }
