@@ -32,7 +32,7 @@ everyday software changes. Install just the rule with
 | [`assess`](./skills/assess/README.md) | Assess the quality of a codebase or specified scope in light of its intended purpose, requirements, and context. | `axm install @craigsmitham/skills/assess` |
 | [`stabilize`](./skills/stabilize/README.md) | Stabilize a codebase or specified scope by correcting failures and material weaknesses in behavior or engineering feedback. | `axm install @craigsmitham/skills/stabilize` |
 | [`refresh`](./skills/refresh/README.md) | Refresh a codebase or specified scope to remain supportable as dependencies, platforms, toolchains, and external contracts evolve. | `axm install @craigsmitham/skills/refresh` |
-| [`simplify`](./skills/simplify/README.md) | Simplify a supported capability by reducing the concepts a contributor must understand and the decisions they must change in multiple places. | `axm install @craigsmitham/skills/simplify` |
+| [`simplify`](./skills/simplify/README.md) | Simplify a codebase or specified scope by reducing the complexity required to understand, use, and change its supported capabilities. | `axm install @craigsmitham/skills/simplify` |
 | [`align`](./skills/align/README.md) | Align a codebase or a specified part with supplied or identified requirements and guidance. | `axm install @craigsmitham/skills/align` |
 | [`reconcile`](./skills/reconcile/README.md) | Reconcile a repository or a specified part by resolving unnecessary duplication and unintended divergence in its content. | `axm install @craigsmitham/skills/reconcile` |
 | [`modularize`](./skills/modularize/README.md) | Modularize a codebase or a specified part around cohesive responsibilities that can evolve independently. | `axm install @craigsmitham/skills/modularize` |

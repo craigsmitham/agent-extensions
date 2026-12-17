@@ -38,7 +38,7 @@ All nine skill identities are under `@craigsmitham/skills/`.
 | `stabilize` | Behavior, tests, builds, or environments are unreliable or materially weak. | Dependable behavior and trustworthy feedback under the conditions that exposed the weakness. |
 | `refresh` | Dependencies, platforms, toolchains, or external contracts are changing. | A supportable configuration that preserves compatibility throughout migration and recovery. |
 | `prune` | Elements no longer justify their continued presence. | Less upkeep for a system that still supports required uses, including recovery. |
-| `simplify` | Retained capabilities require unnecessarily burdensome machinery. | Less total maintenance burden through direct implementation, suitable reuse, or consolidation. |
+| `simplify` | A supported capability is harder to understand, use, or change than it needs to be. | Fewer concepts to understand and fewer edits to coordinate, with supported behavior preserved. |
 | `modularize` | Responsibilities are entangled and changes spread across unrelated concerns. | Cohesive responsibilities that can evolve independently. |
 | `generalize` | An assumption prevents a capability from serving a related case. | A broader range of uses with the guarantees existing callers rely on. |
 | `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain supported by comparison with a relevant baseline. |

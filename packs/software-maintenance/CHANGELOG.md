@@ -22,6 +22,10 @@ Updates `prune` (>=0.3.0) to define success by the upkeep eliminated and
 the capabilities preserved. Removal includes anything that existed solely
 to support a retired element.
 
+Updates `simplify` (>=0.3.0) to judge simplicity by what a representative
+task takes to understand and complete. The assessment accounts for work
+shifted to callers, operators, and maintainers.
+
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
 while preserving existing guarantees. The pack includes nine explicitly
 invoked skills and the existing rule. Each skill remains available on its own.
