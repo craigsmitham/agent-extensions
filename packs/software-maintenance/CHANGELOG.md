@@ -14,6 +14,10 @@ Updates `stabilize` (>=0.2.0) to define dependable behavior, resilience,
 and trustworthy feedback. Evidence distinguishes a durable correction
 from temporary containment and makes remaining risks explicit.
 
+Updates `refresh` (>=0.2.0) to weigh ongoing support and adoption costs
+and preserve compatibility through migration and recovery. Open migrations
+identify remaining consumers, ownership, and conditions for completion.
+
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
 while preserving existing guarantees. The pack includes nine explicitly
 invoked skills and the existing rule. Each skill remains available on its own.
