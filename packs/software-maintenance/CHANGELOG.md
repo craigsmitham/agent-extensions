@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0
+
+Restores `reconcile` (>=0.2.0) for finding, correcting, and preventing
+unintended drift. The skill preserves legitimate differences and makes
+unresolved conflicts explicit. When related parts already agree and the
+goal is to reduce duplicated upkeep, use `simplify`.
+
+The pack now includes ten explicitly invoked skills and the existing rule.
+`reconcile` remains available on its own.
+
 ## 0.5.0
 
 Broadens `assess` (>=0.2.0) to judge how well the requested subject serves

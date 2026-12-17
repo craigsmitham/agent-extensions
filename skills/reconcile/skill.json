@@ -3,13 +3,13 @@
   "owner": "@craigsmitham",
   "type": "skill",
   "name": "reconcile",
-  "version": "0.1.1",
-  "description": "Reconcile a repository or a specified part by resolving unnecessary duplication and unintended divergence in its content.",
+  "version": "0.2.0",
+  "description": "Detect and resolve unintended divergence across a codebase or specified scope while preserving legitimate differences.",
   "keywords": [
     "reconciliation",
-    "deduplication",
+    "semantic consistency",
     "drift",
-    "consistency",
+    "configuration drift",
     "repository maintenance"
   ],
   "repository": {
@@ -19,5 +19,8 @@
   },
   "homepage": "https://github.com/craigsmitham/agent-extensions",
   "license": "MIT",
-  "standalone": true
+  "standalone": true,
+  "recommendedPacks": [
+    "@craigsmitham/packs/software-maintenance"
+  ]
 }

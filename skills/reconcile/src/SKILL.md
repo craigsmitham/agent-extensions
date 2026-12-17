@@ -1,25 +1,58 @@
 ---
 name: reconcile
-description: Reconcile a repository or a specified part by resolving unnecessary duplication and unintended divergence in its content.
+description: Detect and resolve unintended divergence across a codebase or specified scope while preserving legitimate differences.
 disable-model-invocation: true
 ---
 
-Reconcile the requested scope: resolve unnecessary duplication and unintended
-divergence among representations of the same facts, rules, or responsibilities.
+Reconciliation restores consistency among related parts of a
+system that are expected to agree.
 
-For opportunity questions, assess candidates and their tradeoffs without
-implementing them. For change requests, carry the requested outcome through
-implementation and verification within the authorized scope.
+## Desired outcomes
 
-Establish the intended meaning from applicable authority and evidence. Preserve
-legitimate differences in scope, purpose, audience, and behavior; similarity
-alone does not establish equivalence. Recency or frequency alone does not
-establish authority.
+- **Visible divergence.** Unintended differences in meaning,
+  behavior, assumptions, and representations are identifiable,
+  together with their practical consequences.
 
-Consolidate shared content where doing so reduces maintenance burden. Where
-separate representations remain useful, make their relationship clear and use
-appropriate means to keep them consistent.
+- **Semantic consistency.** Related parts agree on the facts,
+  concepts, rules, and obligations they share.
 
-The result should preserve required information and behavior, with evidence
-supporting its coherence and any unresolved conflicts or uncertainty made
-explicit.
+- **Established authority.** The basis for resolving discrepancies
+  is clear and supported by applicable requirements, ownership,
+  intent, and evidence.
+
+- **Preserved distinctions.** Legitimate differences in purpose,
+  context, audience, version, and operating conditions remain intact.
+
+- **Coherent evolution.** Changes to shared knowledge are reflected
+  wherever their consequences apply. Superseded assumptions and
+  contradictory representations no longer persist unintentionally.
+
+- **Reduced recurrence.** The design limits opportunities for the
+  same divergence to arise again, proportionate to its likelihood
+  and consequences.
+
+- **Demonstrable consistency.** Evidence establishes agreement
+  across the affected representations and behaviors.
+
+## Appropriate scope
+
+Consistency concerns shared meaning and obligations. Related
+representations may differ in form, detail, and implementation.
+
+Recency, frequency, and existing behavior alone do not establish
+correctness. Where authority or intended meaning remains uncertain,
+the discrepancy and its consequences remain explicit.
+
+Consolidation, shared definitions, generation, and consistency
+checks are justified when their benefits outweigh the coupling
+and maintenance obligations they introduce.
+
+## Expected result
+
+For an opportunity question, the user receives an assessment of
+material drift, its significance, likely causes, and worthwhile
+ways to resolve it. The subject remains unchanged.
+
+For a change request, unintended divergence is resolved within
+the authorized scope. Evidence establishes restored consistency,
+legitimate remaining differences, and any unresolved uncertainty.

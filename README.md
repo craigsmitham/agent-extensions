@@ -12,7 +12,7 @@ and are not published from this repository.
 
 | Pack | Purpose | Install |
 | --- | --- | --- |
-| [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and nine explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
+| [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and ten explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
 | [`effect`](./packs/effect/README.md) | Adopt Effect v4 incrementally across TypeScript with a workspace rule and 38 design and review checklists | `axm install @craigsmitham/packs/effect` |
 | [`docs`](./packs/docs/README.md) | Write, organize, and review documentation across domains in software engineering workspaces | `axm install @craigsmitham/packs/docs` |
 | `research` | Fresh-context, read-only research framing and evidence gathering with inspectable uncertainty | `axm install @craigsmitham/packs/research` |
@@ -34,7 +34,7 @@ everyday software changes. Install just the rule with
 | [`refresh`](./skills/refresh/README.md) | Refresh a codebase or specified scope to remain supportable as dependencies, platforms, toolchains, and external contracts evolve. | `axm install @craigsmitham/skills/refresh` |
 | [`simplify`](./skills/simplify/README.md) | Simplify a codebase or specified scope by reducing the complexity required to understand, use, and change its supported capabilities. | `axm install @craigsmitham/skills/simplify` |
 | [`align`](./skills/align/README.md) | Align a codebase or a specified part with supplied or identified requirements and guidance. | `axm install @craigsmitham/skills/align` |
-| [`reconcile`](./skills/reconcile/README.md) | Reconcile a repository or a specified part by resolving unnecessary duplication and unintended divergence in its content. | `axm install @craigsmitham/skills/reconcile` |
+| [`reconcile`](./skills/reconcile/README.md) | Detect and resolve unintended divergence across a codebase or specified scope while preserving legitimate differences. | `axm install @craigsmitham/skills/reconcile` |
 | [`modularize`](./skills/modularize/README.md) | Modularize a codebase or a specified part around cohesive responsibilities that can evolve independently. | `axm install @craigsmitham/skills/modularize` |
 | [`reuse`](./skills/reuse/README.md) | Adapt a codebase or a specified part to use suitable existing capabilities with less maintenance burden. | `axm install @craigsmitham/skills/reuse` |
 | [`improve`](./skills/improve/README.md) | Improve a codebase or a specified part with evidence-backed gains in fitness for its intended purpose. | `axm install @craigsmitham/skills/improve` |

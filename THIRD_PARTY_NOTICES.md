@@ -124,8 +124,8 @@ or code is vendored.
 ## Repository reconciliation
 
 The `reconcile` skill contains original instructions and explanatory prose
-about duplication, divergence, and appropriate independence among repository
-content. No third-party text or code is vendored; the package uses MIT.
+about detecting and resolving unintended drift while preserving legitimate
+differences. No third-party text or code is vendored. The package uses MIT.
 
 ## Software improvement
 
