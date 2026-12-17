@@ -26,6 +26,10 @@ Updates `simplify` (>=0.3.0) to judge simplicity by what a representative
 task takes to understand and complete. The assessment accounts for work
 shifted to callers, operators, and maintainers.
 
+Updates `modularize` (>=0.3.0) to judge boundaries by the independence
+they provide. Representative changes show which decisions stay local
+and which dependencies remain necessary.
+
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
 while preserving existing guarantees. The pack includes nine explicitly
 invoked skills and the existing rule. Each skill remains available on its own.

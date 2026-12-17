@@ -39,7 +39,7 @@ All nine skill identities are under `@craigsmitham/skills/`.
 | `refresh` | Dependencies, platforms, toolchains, or external contracts are changing. | A supportable configuration that preserves compatibility throughout migration and recovery. |
 | `prune` | Elements no longer justify their continued presence. | Less upkeep for a system that still supports required uses, including recovery. |
 | `simplify` | A supported capability is harder to understand, use, or change than it needs to be. | Fewer concepts to understand and fewer edits to coordinate, with supported behavior preserved. |
-| `modularize` | Responsibilities are entangled and changes spread across unrelated concerns. | Cohesive responsibilities that can evolve independently. |
+| `modularize` | Changes spread across unrelated responsibilities. | Related decisions stay together, and each module can change without exposing its internal decisions to others. |
 | `generalize` | An assumption prevents a capability from serving a related case. | A broader range of uses with the guarantees existing callers rely on. |
 | `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain supported by comparison with a relevant baseline. |
 
