@@ -15,9 +15,12 @@ State gaps that limit the conclusion; missing telemetry is not proof of disuse.
 
 An opportunity question requests assessment and recommendations. An
 implementation request authorizes the requested bounded change and its necessary
-verification. If you use the [maintenance pack](../README.md), choose
-`assess` for the read-only assessment. Publishing, deployment, consumer
-retirement, and other external actions follow the authority of the actual task.
+verification. In the [maintenance pack](../README.md), `assess` gives a
+read-only judgment of how well the subject serves its purpose. It can
+inform maintenance priorities and identify strengths to preserve.
+
+Publishing, deployment, consumer retirement, and other external actions
+follow the authority of the actual task.
 
 Required behavior constrains maintenance. Existing behavior may contain defects,
 and requirements may be explicitly superseded. Identify that distinction rather

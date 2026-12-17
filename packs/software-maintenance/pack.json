@@ -6,7 +6,7 @@
   "keywords": [
     "software maintenance",
     "codebase health",
-    "prioritization",
+    "quality assessment",
     "stabilization",
     "dependency lifecycle",
     "pruning",
@@ -26,7 +26,7 @@
   "type": "pack",
   "name": "software-maintenance",
   "dependencies": {
-    "@craigsmitham/skills/assess": ">=0.1.0",
+    "@craigsmitham/skills/assess": ">=0.2.0",
     "@craigsmitham/skills/align": ">=0.1.2",
     "@craigsmitham/skills/stabilize": ">=0.1.0",
     "@craigsmitham/skills/refresh": ">=0.1.0",

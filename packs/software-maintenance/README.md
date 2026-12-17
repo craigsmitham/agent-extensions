@@ -33,7 +33,7 @@ All nine skill identities are under `@craigsmitham/skills/`.
 
 | Skill | Choose it when… | Desired outcome |
 | --- | --- | --- |
-| `assess` | You need to choose worthwhile maintenance in a bounded scope. | Evidence-supported priorities, prerequisites, and visible uncertainty; assessment only. |
+| `assess` | You want to know how well something serves its purpose. | A read-only judgment of quality grounded in evidence, including strengths, weaknesses, and worthwhile improvements. |
 | `align` | Code has drifted from applicable requirements or guidance. | Verified conformance to requirements, with justified departures from guidance made explicit. |
 | `stabilize` | Behavior, tests, builds, or environments are unreliable or materially weak. | Corrected failures or weaknesses and trustworthy evidence of the correction. |
 | `refresh` | Dependencies, platforms, toolchains, or external contracts are changing. | A supportable, compatible configuration and completed justified migrations. |
@@ -57,9 +57,15 @@ opportunities requests findings and recommendations. A request to make a change
 requests implementation and verification within that scope. Mentioning a skill
 in an opportunity question does not authorize edits.
 
+For a read-only judgment of quality, try `$assess our checkout flow for
+first-time buyers`. The assessment explains what works well, where buyers
+may struggle, and how strong the evidence is. It leaves the checkout flow
+and work tracker unchanged.
+
+The other skills support both kinds of request.
+
 | Find opportunities | Direct request |
 | --- | --- |
-| `What maintenance opportunities does $assess identify in our checkout flow?` | `$assess our checkout flow and recommend the next maintenance priority` (assessment only) |
 | `Where does our API need to $align with the published error contract?` | `$align our API error responses with the published contract` |
 | `Where could we $stabilize our build and test pipeline?` | `$stabilize the intermittent failures in our build and test pipeline` |
 | `What opportunities do we have to $refresh our runtime and dependencies?` | `$refresh our runtime and dependencies to a compatible supported configuration` |

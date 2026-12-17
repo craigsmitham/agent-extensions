@@ -29,7 +29,7 @@ everyday software changes. Install just the rule with
 | Skill | Purpose | Install |
 | --- | --- | --- |
 | [`git-tidy`](./skills/git-tidy/README.md) | Review and apply Git housekeeping in batches across repositories and worktrees. | `axm install @craigsmitham/skills/git-tidy` |
-| [`assess`](./skills/assess/README.md) | Assess maintenance health and prioritize worthwhile interventions in a codebase or specified scope; assessment only. | `axm install @craigsmitham/skills/assess` |
+| [`assess`](./skills/assess/README.md) | Assess the quality of a codebase or specified scope in light of its intended purpose, requirements, and context. | `axm install @craigsmitham/skills/assess` |
 | [`stabilize`](./skills/stabilize/README.md) | Stabilize a codebase or specified scope by correcting failures and material weaknesses in behavior or engineering feedback. | `axm install @craigsmitham/skills/stabilize` |
 | [`refresh`](./skills/refresh/README.md) | Refresh a codebase or specified scope to remain supportable as dependencies, platforms, toolchains, and external contracts evolve. | `axm install @craigsmitham/skills/refresh` |
 | [`simplify`](./skills/simplify/README.md) | Simplify a supported capability by reducing the concepts a contributor must understand and the decisions they must change in multiple places. | `axm install @craigsmitham/skills/simplify` |
