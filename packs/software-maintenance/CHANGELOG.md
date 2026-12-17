@@ -31,8 +31,14 @@ they provide. Representative changes show which decisions stay local
 and which dependencies remain necessary.
 
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
-while preserving existing guarantees. The pack includes nine explicitly
-invoked skills and the existing rule. Each skill remains available on its own.
+while preserving existing guarantees.
+
+Updates `improve` (>=0.3.0) to compare gains against a representative
+baseline, account for costs and tradeoffs, and distinguish demonstrated
+benefits from expected ones.
+
+The pack includes nine explicitly invoked skills and the existing rule.
+Each skill remains available on its own.
 
 ## 0.4.0
 

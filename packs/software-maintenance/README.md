@@ -41,7 +41,7 @@ All nine skill identities are under `@craigsmitham/skills/`.
 | `simplify` | A supported capability is harder to understand, use, or change than it needs to be. | Fewer concepts to understand and fewer edits to coordinate, with supported behavior preserved. |
 | `modularize` | Changes spread across unrelated responsibilities. | Related decisions stay together, and each module can change without exposing its internal decisions to others. |
 | `generalize` | An assumption prevents a capability from serving a related case. | A broader range of uses with the guarantees existing callers rely on. |
-| `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain supported by comparison with a relevant baseline. |
+| `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain over a representative baseline, with costs, tradeoffs, and uncertainty made clear. |
 
 Stabilization restores dependable behavior or feedback; improvement advances a
 selected quality. Refresh responds to an evolving environment. Pruning removes

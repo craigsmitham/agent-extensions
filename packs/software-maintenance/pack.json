@@ -34,7 +34,7 @@
     "@craigsmitham/skills/simplify": ">=0.3.0",
     "@craigsmitham/skills/modularize": ">=0.3.0",
     "@craigsmitham/skills/generalize": ">=0.2.0",
-    "@craigsmitham/skills/improve": ">=0.2.0",
+    "@craigsmitham/skills/improve": ">=0.3.0",
     "@craigsmitham/rules/minimize-conceptual-complexity": "^0.1.0"
   }
 }
