@@ -34,7 +34,7 @@ All nine skill identities are under `@craigsmitham/skills/`.
 | Skill | Choose it when… | Desired outcome |
 | --- | --- | --- |
 | `assess` | You want to know how well something serves its purpose. | A read-only judgment of quality grounded in evidence, including strengths, weaknesses, and worthwhile improvements. |
-| `align` | Code has drifted from applicable requirements or guidance. | Verified conformance to requirements, with justified departures from guidance made explicit. |
+| `align` | A reference has changed or code has drifted from it. | Verified conformance to requirements and fidelity to the intent of guidance, with permitted choices preserved and discrepancies visible. |
 | `stabilize` | Behavior, tests, builds, or environments are unreliable or materially weak. | Corrected failures or weaknesses and trustworthy evidence of the correction. |
 | `refresh` | Dependencies, platforms, toolchains, or external contracts are changing. | A supportable, compatible configuration and completed justified migrations. |
 | `prune` | Elements no longer justify their continued presence. | A smaller, coherent system that preserves remaining obligations. |

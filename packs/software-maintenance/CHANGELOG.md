@@ -6,6 +6,10 @@ Broadens `assess` (>=0.2.0) to judge how well the requested subject serves
 its purpose, including strengths worth preserving and limits on the evidence.
 Assessment remains read-only.
 
+Updates `align` (>=0.2.0) to distinguish mandatory requirements from
+recommendations and examples. Alignment preserves permitted variation
+and makes exceptions and remaining discrepancies explicit.
+
 Restores `generalize` (>=0.2.0) for extending a capability to related cases
 while preserving existing guarantees. The pack includes nine explicitly
 invoked skills and the existing rule. Each skill remains available on its own.
