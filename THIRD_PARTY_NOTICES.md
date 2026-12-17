@@ -113,6 +113,14 @@ discussions below and in their READMEs. No source text or code is vendored;
 the maintenance pack and these skills use MIT. Linked sources retain their
 respective rights.
 
+## Minimize conceptual complexity
+
+The [rule README](rules/minimize-conceptual-complexity/README.md) credits the
+Scheme report, Martin Fowler and Kent Beck, Daniel Jackson, Russ Cox, the
+React documentation, the Rust RFC template, and Google's code review guidance.
+The rule and examples are original MIT-licensed material. No third-party text
+or code is vendored.
+
 ## Repository reconciliation
 
 The `reconcile` skill contains original instructions and explanatory prose
