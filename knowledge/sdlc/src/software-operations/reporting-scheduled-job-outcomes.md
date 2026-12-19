@@ -4,6 +4,7 @@ title: Reporting scheduled job outcomes
 description: When a recurring job finishes, show what the run established and notify the person who can act on a change.
 tags: [software-operations, scheduling, cron, reporting, notifications]
 status: draft
+generated: { by: codex/gpt-6, at: 2026-12-11T03:42:39Z }
 ---
 
 # Reporting scheduled job outcomes

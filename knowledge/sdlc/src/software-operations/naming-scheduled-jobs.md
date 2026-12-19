@@ -11,6 +11,7 @@ sources:
   - id: kubernetes
     title: CronJob
     resource: https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/
+generated: { by: codex/gpt-6, at: 2026-12-08T16:52:49Z }
 ---
 
 # Naming scheduled jobs

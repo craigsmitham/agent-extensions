@@ -9,6 +9,7 @@ sources:
     resource: https://mir.cs.illinois.edu/marinov/publications/ShiETAL18TSRinReal.pdf
   - title: Coverage Is Not Strongly Correlated with Test Suite Effectiveness
     resource: https://www.cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf
+generated: { by: codex/gpt-6, at: 2026-12-03T10:57:41Z }
 ---
 
 # Pruning a test suite
