@@ -95,23 +95,36 @@ or MDN documentation.
 
 ## Software maintenance
 
-The `software-maintenance` pack and its maintenance guide contain original
-guidance informed by SWEBOK's maintenance account, the SEI's technical-debt
-recommendations, DORA's research on testing, small batches, and documentation,
-NIST SSDF, Software Engineering at Google, Google SRE's treatment of toil, and
-the SPACE framework. Peter Drucker's renewal practices remain an organizational
-inspiration. The [maintenance guide](packs/software-maintenance/guides/maintaining-a-codebase.md#foundations-and-limits)
-identifies the sources and distinguishes the pack's composition and sequencing
-from the source authors' claims.
+The [software maintenance pack](packs/software-maintenance/README.md)
+draws on the following work. The choice of skills and their recommended
+sequence reflect the pack author's judgment.
 
-The new `assess`, `stabilize`, `refresh`, and `simplify` skills contain original
-instructions and explanatory prose drawing on those engineering sources.
-Their package READMEs identify the relevant contributions; `simplify` also
+- [SWEBOK: Software Maintenance](https://swebokwiki.org/Chapter_5:_Software_Maintenance)
+  informs the breadth of maintenance and its migration and retirement concerns.
+- [SEI's technical-debt recommendations](https://www.sei.cmu.edu/blog/5-recommendations-to-help-your-organization-manage-technical-debt/)
+  inform visibility, prioritization, tradeoffs, and contextual measures.
+- [DORA's test automation](https://dora.dev/capabilities/test-automation/) and
+  [small batches](https://dora.dev/capabilities/working-in-small-batches/)
+  inform trustworthy feedback and bounded interventions.
+- [NIST SSDF](https://csrc.nist.gov/projects/ssdf) informs security maintenance
+  and learning from root causes.
+- [Software Engineering at Google](https://abseil.io/resources/swe-book)
+  informs dependency management, deprecation, and consumer migration.
+- Google SRE's [Eliminating Toil](https://sre.google/sre-book/eliminating-toil/),
+  DORA's [Documentation quality](https://dora.dev/capabilities/documentation-quality/),
+  and [The SPACE of Developer Productivity](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/)
+  informed the former guide's treatment of recurring work, documentation,
+  and measurement.
+- [Peter Drucker's renewal practices](https://drucker.institute/wp-content/uploads/2018/08/Reading_Drucker-on-Creating-an-Innovative-Culture.pdf)
+  inspired the emphasis on deciding what to retire and what to improve.
+
+The `assess`, `stabilize`, `refresh`, and `simplify` skills contain original
+instructions and explanatory prose drawing on these engineering sources.
+Their package READMEs identify the relevant contributions. `simplify` also
 draws on Martin Fowler's YAGNI and refactoring guidance and Sandi Metz's
-The Wrong Abstraction. The revised retained members preserve their source
-discussions below and in their READMEs. No source text or code is vendored;
-the maintenance pack and these skills use MIT. Linked sources retain their
-respective rights.
+The Wrong Abstraction. Other members discuss their sources below and in
+their READMEs. The pack and these skills use MIT. No third-party text or
+code is vendored. Linked sources retain their respective rights.
 
 ## Minimize conceptual complexity
 

@@ -1,28 +1,39 @@
 # Software maintenance
 
-Keep a codebase dependable and easy to change. A [standing rule](https://github.com/craigsmitham/agent-extensions/tree/main/rules/minimize-conceptual-complexity)
-guides everyday changes toward simpler designs. You choose which skills
-to invoke and when.
+Keep a codebase dependable, supportable, understandable, and economical to change.
+
+The pack includes eleven skills you can invoke independently and a
+[standing rule to minimize conceptual complexity](https://github.com/craigsmitham/agent-extensions/tree/main/rules/minimize-conceptual-complexity).
 
 ## Recommended sequence
 
-For [routine maintenance](guides/maintaining-a-codebase.md), use this
-order and skip steps you don’t need.
+Use this order as a starting point for routine maintenance. Skip steps that
+offer little benefit and change the order when the work calls for it.
 
-1. **`$assess`** what works, what needs attention, and what to preserve.
-2. **`$stabilize`** unreliable behavior and tests so you can verify later changes.
-3. **`$reconcile`** disagreements between code, tests, and docs to establish the intended behavior.
-4. **`$prune`** what you can safely retire before spending more time on it.
-5. **`$simplify`** what remains so it takes less effort to understand and change.
-6. **`$codify`** the remaining rules so the system can apply or check them automatically.
+| Order | Skill | Purpose |
+| ---: | --- | --- |
+| 1 | `$assess` | Identify strengths, weaknesses, and priorities. |
+| 2 | `$stabilize` | Restore reliable behavior, tests, and builds. |
+| 3 | `$reconcile` | Resolve unintended differences between code, tests, and documentation. |
+| 4 | `$align` | Bring the system into agreement with applicable requirements and guidance. |
+| 5 | `$prune` | Remove unnecessary capabilities, dependencies, and the work of maintaining them. |
+| 6 | `$refresh` | Keep the remaining dependencies, platforms, and tools supported and compatible. |
+| 7 | `$simplify` | Make the system easier to understand, use, and change. |
+| 8 | `$modularize` | Separate responsibilities that should evolve independently. |
+| 9 | `$generalize` | Extend an existing capability to support related uses as the need arises. |
+| 10 | `$improve` | Target a specific quality and measure the gain against the initial assessment. |
+| 11 | `$codify` | Reduce reliance on remembered instructions through design, automation, and deterministic checks. |
 
 Use `$assess` again to see what improved. Stop when further work no longer
 justifies its cost.
 
-## How the other skills fit
+## Why this order?
 
-- **`$align`** with a known requirement. If it settles a disagreement, you can skip `$reconcile`.
-- **`$refresh`** dependencies you still need after pruning. An upgrade may let you remove workarounds.
-- **`$modularize`** to separate responsibilities that need to change independently.
-- **`$generalize`** to extend an existing capability to related uses while preserving current behavior.
-- **`$improve`** a specific quality and measure the gain against your initial assessment.
+- Make sure you can verify changes before undertaking substantial work.
+- Resolve disagreements before enforcing requirements.
+- Retire what you no longer need before upgrading what remains.
+- Simplify before introducing new abstractions.
+- Build lasting decisions into the system to prevent recurring mistakes.
+
+With unchanged requirements and evidence, repeated maintenance should
+converge toward no further changes.
