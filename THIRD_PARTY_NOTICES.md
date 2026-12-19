@@ -127,6 +127,14 @@ The `reconcile` skill contains original instructions and explanatory prose
 about detecting and resolving unintended drift while preserving legitimate
 differences. No third-party text or code is vendored. The package uses MIT.
 
+## Codifying software requirements
+
+The `codify` skill contains original MIT-licensed guidance informed by
+Alexis King's Parse, don't validate, the iComment and ContextCov studies,
+Software Engineering at Google, and OpenAI's harness engineering experience.
+The [package README](skills/codify/README.md) links the sources and describes
+their contributions. No third-party text or code is vendored.
+
 ## Software improvement
 
 The `improve` skill contains original guidance inspired by Peter Drucker's

@@ -155,6 +155,7 @@ expected=(
   rules/use-effect
   skills/align
   skills/assess
+  skills/codify
   skills/delivery
   skills/devops-docs
   skills/docs
