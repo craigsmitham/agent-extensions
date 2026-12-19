@@ -21,6 +21,6 @@ fits the decision.
 
 ## Concept status
 
-A page marked `status: draft` is new or substantially rewritten and awaits
-the maintainer’s acceptance. You can use it, and it may still change. The
-[update log](src/log.md) records the editorial reviews the pages have had.
+A page marked `status: draft` is new or substantially rewritten, and no
+review of its current content is recorded yet. You can use it, and it may
+still change. The [update log](src/log.md) records the reviews.

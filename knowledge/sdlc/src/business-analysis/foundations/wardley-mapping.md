@@ -3,7 +3,7 @@ type: Explanation
 title: Wardley mapping
 description: How Wardley mapping connects user needs, dependencies, and evolution to situational awareness, strategic choices, appropriate methods, and continuous learning across product engineering.
 tags: [wardley-mapping, strategy, situational-awareness, user-needs, value-chain, evolution, climatic-patterns, doctrine, gameplay, sourcing, inertia, business-analysis]
-status: draft
+status: stable
 sources:
   - id: cycle
     resource: https://medium.com/wardleymaps/on-being-lost-2ef5f05eb1ec

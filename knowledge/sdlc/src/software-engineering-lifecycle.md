@@ -4,6 +4,7 @@ title: The software development lifecycle
 description: Six recurring activities connect the reason for a software change to what happens when people use it.
 tags: [software-engineering, lifecycle, delivery, operations]
 license: CC-BY-SA-4.0
+status: stable
 ---
 # The software development lifecycle
 

@@ -3,9 +3,10 @@
   terminology or claims before publishing.
 - When changing the docs pack or its members, follow the
   [docs editorial guidance](knowledge/docs/AGENTS.md).
-- In knowledge bundles, `status: draft` marks a new or substantially rewritten
-  concept awaiting the owner’s acceptance. Leave promotion to `stable` to the
-  owner. An editorial review recorded in a log does not change a status.
+- In knowledge bundles, mark a new or substantially rewritten concept
+  `status: draft`. Promote it to `stable` in the change that records a review
+  of its current content in the bundle’s log or under `reviews/`. Record
+  `sources` and `generated` only when known. Never invent them.
 
 
 <!-- axm:knowledge -->

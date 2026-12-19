@@ -4,6 +4,7 @@ title: Assessing the path to production
 description: Trace a change through the four delivery steps, compare observed results with acceptable limits and targets, and choose which finding to act on.
 tags: [software-delivery, verification, cycle-time, landing-zones]
 license: CC-BY-4.0
+status: stable
 sources:
   - id: landing-zones
     title: Agile Landing Zones
