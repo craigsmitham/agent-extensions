@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.4
+
+Presents the eleven skills as a workbench for individual or combined use.
+The table order doubles as a suggested sequence for routine maintenance.
+Pack membership and behavior are unchanged.
+
 ## 0.7.3
 
 Combines all eleven skills into one recommended sequence in the README.
