@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-19
+
+- Declared CC-BY-4.0 in the frontmatter of the delivery model and the direct-to-main guide, matching the assessment guide. Listed the two works the delivery model cites in its `sources`.
+
 ## 2026-11-27
 
 - Added [Assessing the path to production](guides/assessing-the-path-to-production.md) with an example of using agile landing zones to interpret delivery measures.

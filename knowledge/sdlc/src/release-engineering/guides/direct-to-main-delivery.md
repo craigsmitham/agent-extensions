@@ -3,6 +3,7 @@ type: Guide
 title: Direct-to-main delivery with parallel agents
 description: Choose checks, integrate concurrent work, and confirm a release when developers and agents land changes directly on main and deploy from it.
 tags: [continuous-integration, continuous-delivery, trunk-based-development, readiness, deployment, rollout, stale-evidence]
+license: CC-BY-4.0
 status: draft
 sources:
   - id: trunk

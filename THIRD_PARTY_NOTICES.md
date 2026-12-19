@@ -183,29 +183,54 @@ Its [package README](skills/generalize/README.md)
 links the sources and explains each contribution. No source text or code is
 vendored; the package's original instructions and explanatory prose use MIT.
 
-## Software-engineering discipline migration
+## SDLC knowledge
 
-The discipline knowledge bundles retain
-existing product-engineering material and its source attribution.
-These bundles synthesize ideas from public sources identified in each
-concept’s provenance metadata. These include public
-agent-engineering guidance from Anthropic and OpenAI, Silicon Valley Product
-Group's product-model writing,
-Roger L. Martin's Playing to Win writing, and Harvard Business School's
-value-stick materials. The `product-engineering` bundle also absorbed the
-retired `software-engineering` and `work-management` bundles, adding sources
-such as ISO/IEC/IEEE and NIST standards, published Google engineering material,
-Martin Fowler's and Kent Beck's public writing on testing, the DORA research
-program, and public build-tool and browser-automation documentation. The
-bundle contains original summaries and applications; it does not vendor those
-sources or reproduce their proprietary templates.
+The `sdlc` knowledge bundle covers seven software-engineering disciplines.
+Its concepts summarize and apply public sources in original prose and
+examples. A concept that draws on outside work lists it in its `sources`
+metadata, and those entries are the authoritative record. Original
+templates and guides that use no outside source list none.
 
-The migrated foundations also cite Google SRE material, NASA and
-DOE maintenance guidance, Parnas's software-aging work, Bill Buxton's design
-work, Fred Brooks's essays, Ryan Singer's Shape Up, Glen Alleman's project
-management writing, and Peter Drucker's business and renewal writing. Each
-concept records its specific sources and distinguishes original applications
-from the source authors' claims.
+Two concepts adapt openly licensed works and say what they changed:
+
+- [Wardley mapping](knowledge/sdlc/src/business-analysis/foundations/wardley-mapping.md)
+  adapts Simon Wardley's *Wardley Maps*, published under CC BY-SA 4.0. Its
+  tables retain selected source entries. The two map diagrams are original
+  illustrations using Wardley's map grammar.
+- [Domain-driven design](knowledge/sdlc/src/architecture-and-design/foundations/domain-driven-design.md)
+  paraphrases and reorganizes Eric Evans's *Domain-Driven Design Reference*,
+  published under CC BY 4.0.
+
+The other concepts cite their sources without reproducing them.
+
+- **Business analysis.** Marty Cagan's product-strategy writing for Silicon
+  Valley Product Group, Peter Drucker's business and renewal writing,
+  A.G. Lafley and Roger Martin's Playing to Win, Felix Oberholzer-Gee's
+  value-stick materials from Harvard Business School, G. Lynn Shostack's
+  service blueprinting, and Jobs to Be Done writing from the Christensen
+  Institute and Tony Ulwick.
+- **Requirements engineering.** Alistair Mavin and colleagues' work on EARS
+  and ISO/IEC/IEEE 29148:2018, summarized from a licensed copy with clause
+  references to the normative text.
+- **Architecture and design.** Fred Brooks's essays, Bill Buxton's design
+  work, and domain-driven design writing by Vaughn Vernon, Vlad Khononov,
+  and Alberto Brandolini.
+- **Testing.** Software Engineering at Google and the Google Testing Blog,
+  articles on Martin Fowler's site, Test Desiderata, the ISTQB Foundation
+  Level syllabus, Gojko Adzic's Specification by Example, and public
+  documentation for Cucumber, Playwright, Cypress, Selenium, Testing
+  Library, Storybook, and Nx.
+- **Release engineering.** The DORA research program, Rebecca Wirfs-Brock's
+  agile landing zones, Trunk-Based Development, and Thoughtworks's
+  path-to-production mapping.
+- **Software operations.** Kubernetes and Hangfire documentation on
+  scheduled jobs.
+- **Project management.** Ryan Singer's Shape Up and Glen Alleman's
+  performance-based project management.
+
+Apart from the two adaptations above, the bundle does not vendor its
+sources or reproduce their proprietary templates. Each concept distinguishes
+its original applications from the source authors' claims.
 
 Every name above is credited because a file that survives in the repository
 today cites it. Sources cited only by retired concepts are omitted.

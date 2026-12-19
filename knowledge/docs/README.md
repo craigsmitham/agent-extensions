@@ -18,3 +18,9 @@ readiness decision works, the [authoring guide](src/guides/designing-a-readiness
 to turn release conditions into a usable checklist, or the
 [pattern](src/patterns/readiness-checklist.md) to judge whether this design
 fits the decision.
+
+## Concept status
+
+A page marked `status: draft` is new or substantially rewritten and awaits
+the maintainer’s acceptance. You can use it, and it may still change. The
+[update log](src/log.md) records the editorial reviews the pages have had.

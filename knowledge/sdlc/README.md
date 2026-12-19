@@ -11,4 +11,8 @@ axm knowledge concepts get '@craigsmitham/knowledge/sdlc#release-engineering/fou
 
 ## License and attribution
 
-The release-engineering section retains CC-BY-4.0. The six other discipline sections and shared navigation use CC-BY-SA-4.0. Concept sources, credits, and discipline logs accompany the material.
+The release-engineering section retains CC-BY-4.0, and each of its concepts declares that license in its frontmatter. The six other discipline sections and shared navigation use CC-BY-SA-4.0. A concept that draws on outside work lists it in `sources`. Credits and discipline logs accompany the material.
+
+## Concept status
+
+A concept marked `status: draft` is new or substantially rewritten and awaits the maintainer’s acceptance. You can use it, and it may still change. The discipline logs record the editorial reviews a concept has had. Following OKF, a concept with no `status` is stable.

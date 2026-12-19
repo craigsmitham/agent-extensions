@@ -3,7 +3,13 @@ type: Explanation
 title: Delivering a software change
 description: Follow one change through Implement, Land, Release, and Confirm, from the first useful check to evidence that the change works for its intended users.
 tags: [software-delivery, cycle-time, verification, release-engineering]
+license: CC-BY-4.0
 status: draft
+sources:
+  - title: Thoughtworks on path-to-production mapping
+    resource: https://www.thoughtworks.com/radar/techniques/path-to-production-mapping
+  - title: DORA’s software delivery metrics
+    resource: https://dora.dev/guides/dora-metrics/
 generated: { by: codex/gpt-6, at: 2026-11-27T23:48:04Z }
 ---
 

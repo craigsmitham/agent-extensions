@@ -333,7 +333,7 @@ and public chapter links.[^book]
 
 Adapted from Simon Wardley's *Wardley Maps*, under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the same license
-as this bundle. The reviewed edition is the December 2020 EPUB compiled by
+as this explanation. The reviewed edition is the December 2020 EPUB compiled by
 Ben Mosior. The tables retain the selected source entries and qualifications;
 method suitability is a textual interpretation. Source color marking prior
 chapter coverage is omitted. Prose, arrangement, and the rental example are
