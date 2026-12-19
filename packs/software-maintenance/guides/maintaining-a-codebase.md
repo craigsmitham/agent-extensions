@@ -150,9 +150,23 @@ Stop when the selected outcome is supported or further intervention is unjustifi
 
 ## Foundations and limits
 
-The [pack's source discussion](../README.md#sources-and-rationale) explains
-the engineering foundations. This guide combines those practices. Refine
-local choices from observed use and report what the evidence establishes.
+- [SWEBOK: Software Maintenance](https://swebokwiki.org/Chapter_5:_Software_Maintenance)
+  informs the breadth of maintenance and its migration and retirement concerns.
+- [SEI's technical-debt recommendations](https://www.sei.cmu.edu/blog/5-recommendations-to-help-your-organization-manage-technical-debt/)
+  inform visibility, prioritization, tradeoffs, and contextual measures.
+- [DORA's test automation](https://dora.dev/capabilities/test-automation/) and
+  [small batches](https://dora.dev/capabilities/working-in-small-batches/)
+  inform trustworthy feedback and bounded interventions.
+- [NIST SSDF](https://csrc.nist.gov/projects/ssdf) informs security maintenance
+  and learning from root causes.
+- [Software Engineering at Google](https://abseil.io/resources/swe-book)
+  informs dependency management, deprecation, and consumer migration.
+
+The original pack drew organizational inspiration from
+[Peter Drucker's renewal practices](https://drucker.institute/wp-content/uploads/2018/08/Reading_Drucker-on-Creating-an-Innovative-Culture.pdf).
+That inspiration remains relevant to purposeful abandonment and improvement.
+The choice and ordering of skills reflect this pack's design.
+Each skill’s README explains its own sources and their limits.
 
 [^toil]: Vivek Rau, [Eliminating Toil](https://sre.google/sre-book/eliminating-toil/).
 [^docs]: DORA, [Documentation quality](https://dora.dev/capabilities/documentation-quality/).

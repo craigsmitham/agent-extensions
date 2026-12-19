@@ -100,8 +100,8 @@ guidance informed by SWEBOK's maintenance account, the SEI's technical-debt
 recommendations, DORA's research on testing, small batches, and documentation,
 NIST SSDF, Software Engineering at Google, Google SRE's treatment of toil, and
 the SPACE framework. Peter Drucker's renewal practices remain an organizational
-inspiration. The [package README](packs/software-maintenance/README.md) and
-guide identify the sources and distinguish the pack's composition and sequencing
+inspiration. The [maintenance guide](packs/software-maintenance/guides/maintaining-a-codebase.md#foundations-and-limits)
+identifies the sources and distinguishes the pack's composition and sequencing
 from the source authors' claims.
 
 The new `assess`, `stabilize`, `refresh`, and `simplify` skills contain original

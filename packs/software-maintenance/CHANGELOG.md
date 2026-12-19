@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2
+
+Shortens the README to the pack’s purpose, recommended maintenance sequence,
+and how the skills fit together. Moves source notes to the maintenance
+guide. Pack membership and behavior are unchanged.
+
 ## 0.7.1
 
 Organizes the README around a routine maintenance cycle. A worked API
