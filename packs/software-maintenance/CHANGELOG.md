@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.1
+
+Organizes the README around a routine maintenance cycle. A worked API
+client example shows when to change the sequence, skip work, or stop.
+Pack membership and invocation behavior are unchanged.
+
 ## 0.7.0
 
 Adds `codify` (>=0.1.0) to reduce reliance on contributors remembering

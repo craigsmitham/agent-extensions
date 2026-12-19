@@ -1,66 +1,101 @@
 # Software maintenance
 
-A standing rule to minimize conceptual complexity and eleven explicitly invoked skills for software maintenance.
+Keep software dependable, supportable, understandable, and economical to
+change throughout its useful life. Use a single skill to address a specific
+need or combine skills during [routine maintenance](#routine-maintenance).
 
-Keep software dependable, supportable, understandable, and economical to change
-by selecting worthwhile maintenance, preserving live obligations, and verifying
-the resulting benefit. The pack supports correction, adaptation, prevention,
-and improvement across code and its supporting machinery.
-
-The [rule](https://github.com/craigsmitham/agent-extensions/tree/main/rules/minimize-conceptual-complexity)
-guides everyday changes through the workspace instructions. For a deeper
-review, ask “Where could we $simplify our configuration system?” Look for
-decisions that could disappear or move to one owner, together with an
-example that tests whether two policies really belong together.
-
-Each skill is self-contained and individually installable.
+The pack includes eleven skills and a [standing rule to minimize conceptual complexity](https://github.com/craigsmitham/agent-extensions/tree/main/rules/minimize-conceptual-complexity).
+The rule guides everyday changes through workspace instructions. **Invoke
+each skill explicitly.** Installation does not run or schedule a maintenance
+cycle.
 
 ## Install
 
-```bash
+```sh
 axm install @craigsmitham/packs/software-maintenance
 ```
 
-Install an individual skill when only its outcome is needed:
+Each skill also works on its own. For a read-only assessment, you can
+install just `assess`.
 
-```bash
-axm install @craigsmitham/skills/modularize
+```sh
+axm install @craigsmitham/skills/assess
 ```
 
-## Choose an outcome
+## Routine maintenance
 
-All skill identities are under `@craigsmitham/skills/`.
+Start with a part of the system and a reason to revisit it. For example,
+try `$assess our API client release process for recurring manual work and
+compatibility risks`. Use the findings to decide which steps are worth taking.
 
-| Skill | Choose it when… | Desired outcome |
+```mermaid
+flowchart LR
+    A[Assess] --> B[Stabilize] --> C[Reconcile] --> D[Prune]
+    D --> E[Simplify] --> F[Codify] --> G[Reassess]
+    G -. Next review .-> A
+```
+
+### When to use each skill
+
+| Skill | Ask | Why at this point? |
 | --- | --- | --- |
-| `assess` | You want to know how well something serves its purpose. | A read-only judgment of quality grounded in evidence, including strengths, weaknesses, and worthwhile improvements. |
-| `align` | A reference has changed or code has drifted from it. | Verified conformance to requirements and fidelity to the intent of guidance, with permitted choices preserved and discrepancies visible. |
-| `reconcile` | Related parts disagree and you need to determine which should change. | Agreement on shared facts and behavior, with intentional differences preserved and unresolved conflicts visible. |
-| `codify` | A missed comment, agent instruction, or checklist item can cause an error. | Fewer steps to remember, with required behavior built into the design, automated, or mechanically checked. |
-| `stabilize` | Behavior, tests, builds, or environments are unreliable or materially weak. | Dependable behavior and trustworthy feedback under the conditions that exposed the weakness. |
-| `refresh` | Dependencies, platforms, toolchains, or external contracts are changing. | A supportable configuration that preserves compatibility throughout migration and recovery. |
-| `prune` | Elements no longer justify their continued presence. | Less upkeep for a system that still supports required uses, including recovery. |
-| `simplify` | A supported capability is harder to understand, use, or change than it needs to be. | Fewer concepts to understand and fewer edits to coordinate, with supported behavior preserved. |
-| `modularize` | Changes spread across unrelated responsibilities. | Related decisions stay together, and each module can change without exposing its internal decisions to others. |
-| `generalize` | An assumption prevents a capability from serving a related case. | A broader range of uses with the guarantees existing callers rely on. |
-| `improve` | A selected quality could better serve users, maintainers, or operators. | A worthwhile gain over a representative baseline, with costs, tradeoffs, and uncertainty made clear. |
+| `$assess` | How well does this serve its purpose? | Establish what works, what needs attention, and a baseline for comparison. |
+| `$stabilize` | Can we rely on the behavior, tests, and builds? | Restore enough confidence to tell whether the next change breaks anything. |
+| `$reconcile` | Where do code, tests, and documentation disagree? | Determine which promises to preserve and which differences are intentional. |
+| `$prune` | What can we safely retire? | Check consumers and recovery needs before spending more effort on a capability. |
+| `$simplify` | What could take less knowledge or coordination to change? | Reduce the work of maintaining what remains. |
+| `$codify` | Which mistakes can a missed instruction cause? | Eliminate unnecessary steps and automate or check the obligations that remain. |
+| `$assess` again | What improved, what regressed, and what remains uncertain? | Compare with the starting point and decide whether to continue. |
 
-Use `align` when a known requirement governs the change. Use `reconcile`
-when the schema, examples, and implementation disagree and any of them
-could be wrong. If they already agree but updating them takes too much
-work, use `simplify`.
+Enter the sequence where the evidence points. A production failure may
+call for immediate stabilization. A small change with a clear cause and
+reliable tests may need only one skill. Verify each change as you go.
 
-For example, if the API schema and client disagree, use `reconcile` to
-establish which behavior consumers should get. If they agree today only
-because contributors remember to regenerate the client, use `codify` to
-make that step automatic or catch stale output.
+### When to change the sequence
 
-Stabilization restores dependable behavior or feedback. Improvement advances a
-selected quality. Refresh responds to an evolving environment. Pruning removes
-expendable elements, simplification reduces the burden of retained capabilities,
-and modularization improves independent change. Generalization lets a
-capability serve more cases. The requested outcome determines which skill
-to use and when the work is complete.
+| Situation | Bring in | How it affects the work |
+| --- | --- | --- |
+| An authoritative requirement settles a disagreement. | `$align` | Apply it directly, preserving any choices it permits. |
+| A dependency, platform, or external contract is changing. | `$refresh` | Check whether you can retire the dependency first. An upgrade may then eliminate workarounds. |
+| Unrelated responsibilities change together. | `$modularize` | Separate them before a change that would otherwise spread across the system. |
+| A concrete new use case exposes a limiting assumption. | `$generalize` | Support the related cases together while preserving existing callers' guarantees. |
+| A specific quality warrants investment. | `$improve` | Establish a baseline for that quality and verify the gain and its costs. |
+
+### Maintaining two generations of an API client
+
+Suppose every schema change requires two client builds and a manual
+release checklist. The team suspects it can retire the older client.
+
+1. **Assess and stabilize.** Use `$assess` to identify consumers of each
+   client and record the release steps. If compatibility tests give
+   inconsistent results, use `$stabilize` before relying on them.
+2. **Resolve the discrepancy.** The schema and clients disagree about
+   pagination. Use `$reconcile` to establish what each supported version
+   promises. If an offline tool still depends on the older behavior,
+   keep that client until the tool can migrate.
+3. **Retire and update.** Once migration and recovery needs are met,
+   use `$prune` to remove the old client and its build job. Use `$refresh`
+   to upgrade the remaining generator if its version is losing support.
+4. **Reduce recurring work.** Use `$simplify` to consolidate duplicate
+   generator settings. Use `$codify` to check the committed client against
+   the schema. Add an endpoint and confirm the check flags the stale
+   client. Regenerate the client and confirm the check passes.
+5. **Reassess.** Use `$assess` to compare the manual steps with the
+   original checklist and review evidence that the offline tool still
+   works. If one build and the automated check meet the need, stop there.
+
+### Choosing a cadence
+
+Choose the scope and frequency according to the pace of change, the
+consequences of failure, and the cost of review.
+
+| Occasion | Suggested practice |
+| --- | --- |
+| During feature work | Prune, simplify, or codify within the area already changing. |
+| After a failure | Stabilize the affected behavior, resolve conflicting assumptions, and prevent recurrence where practical. |
+| During periodic upkeep | Try a weekly review of frequently changed areas or a monthly review of a quieter subsystem. Adjust the interval as problems surface or subside. |
+| When requirements or environments change | Check alignment, compatibility, and which existing capabilities still matter. |
+| During longer-term planning | Look for barriers to independent change, demonstrated new uses, and measurable improvements worth pursuing. |
 
 ## Ask for opportunities or action
 
@@ -89,50 +124,43 @@ The other skills support both kinds of request.
 | `What assumptions make it hard to $generalize billing for quarterly plans?` | `$generalize billing to support monthly and quarterly plans` |
 | `How could we $improve the importer's memory use?` | `$improve the importer's memory use without sacrificing required throughput` |
 
-Each skill requires explicit invocation. Codex receives
-`policy.allow_implicit_invocation: false` in `agents/openai.yaml`; the skill
-frontmatter also declares `disable-model-invocation: true` for hosts supporting
-that setting. Use the host's direct skill invocation control as appropriate.
+Use your host's direct skill invocation control. Each skill sets
+`policy.allow_implicit_invocation: false` in `agents/openai.yaml` for Codex
+and `disable-model-invocation: true` in its frontmatter for hosts that
+support that setting.
 
-## Maintenance practice
+## When to stop
 
-The default loop is: assess the need, establish sufficient confidence, perform
-a bounded intervention, verify the benefit, and reconsider the remaining work.
-Enter at the point justified by the task. Urgent failures may take precedence;
-an understood local change may need only brief assessment.
+**With unchanged requirements and evidence, repeated maintenance should
+converge toward no further changes.** A review that finds no worthwhile
+intervention is a successful review.
 
-The [maintenance guide](guides/maintaining-a-codebase.md) explains conditional
-sequencing, prioritization, recurring use, and completion. It is optional reader
-guidance. Each installed skill carries its own essential decision criteria and
-does not depend on this README or another skill being available.
+Compare the demonstrated benefit with the cost of migration, operation,
+and continuing upkeep. Check that supported uses and recovery still work.
+Finish affected tests, configuration, and documentation. Distinguish what
+you verified from what you expect.
 
-Across the pack, a useful result:
+Stop when the intended outcome is supported or further work costs more
+than it would save. If a decision depends on missing evidence or authority,
+identify what remains open and continue any independent work that still
+makes sense.
 
-- Preserves applicable requirements, intended behavior, and live obligations.
-- Addresses a concrete risk, recurring burden, lifecycle change, or quality goal.
-- Accounts for transition, operating, coupling, and ownership costs.
-- Uses evidence proportionate to the intervention and the claim.
-- Completes affected configuration, tests, documentation, and transitional work.
-- Distinguishes demonstrated gains, expected benefits, and unresolved uncertainty.
+## Further reading
 
-A justified no-change result is successful. Structural checks and source
-review establish bounded properties of the packages; they do not prove the
-skills' behavioral effectiveness or guarantee codebase health.
+The [maintenance guide](guides/maintaining-a-codebase.md) explains how to
+prioritize competing needs, sequence changes by their prerequisites, and
+judge whether the evidence supports a claim of improvement.
 
 ## Companion skills and migration
 
-Use `reuse` to adopt an existing capability and `spot-sprawl` to assess
-avoidable maintenance burden. Both are available separately.
-
-Version 0.7.0 adds `codify` to reduce reliance on written instructions. See the
-[changelog](CHANGELOG.md) for exact membership and retention instructions.
-Existing direct installations can retain companion skills independently of
-pack membership. The discipline packs and their knowledge remain separately
-scoped; this pack does not rely on their placeholder skills.
+The separately available `reuse` and `spot-sprawl` skills help you adopt
+existing capabilities and identify avoidable upkeep, respectively. Direct
+installations can remain active independently of pack membership. See the
+[changelog](CHANGELOG.md) for membership changes and retention guidance.
 
 ## Sources and rationale
 
-This is an original synthesis of complementary practices:
+Several engineering practices inform this pack.
 
 - [SWEBOK: Software Maintenance](https://swebokwiki.org/Chapter_5:_Software_Maintenance)
   informs the breadth of maintenance and its migration and retirement concerns.
@@ -155,5 +183,5 @@ Each skill’s README explains its own sources and their limits.
 ## License
 
 The pack metadata and documentation are MIT-licensed. Each member retains its
-declared license. Linked sources retain their respective rights; no source text
+declared license. Linked sources retain their respective rights. No source text
 or code is vendored here.
