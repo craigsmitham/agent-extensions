@@ -15,4 +15,4 @@ The release-engineering section retains CC-BY-4.0, and each of its concepts decl
 
 ## Concept status
 
-A concept marked `status: draft` is new or substantially rewritten, and a review or source check of its current content is still outstanding. You can use it, and it may still change. The [bundle log](src/log.md) lists the concepts that remain drafts and why.
+A concept marked `status: draft` is new or substantially rewritten, and a review or source check of its current content is still outstanding. You can use it, and it may still change. The [bundle log](src/log.md) records each review and names any concept that remains a draft.

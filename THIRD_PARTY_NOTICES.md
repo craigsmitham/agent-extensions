@@ -201,7 +201,9 @@ Two concepts adapt openly licensed works and say what they changed:
   paraphrases and reorganizes Eric Evans's *Domain-Driven Design Reference*,
   published under CC BY 4.0.
 
-The other concepts cite their sources without reproducing them.
+The other concepts cite their sources without reproducing them. The
+principal sources for each discipline follow, and each concept's `sources`
+metadata gives the full record.
 
 - **Business analysis.** Marty Cagan's product-strategy writing for Silicon
   Valley Product Group, Peter Drucker's business and renewal writing,
@@ -217,12 +219,15 @@ The other concepts cite their sources without reproducing them.
   and Alberto Brandolini.
 - **Testing.** Software Engineering at Google and the Google Testing Blog,
   articles on Martin Fowler's site, Test Desiderata, the ISTQB Foundation
-  Level syllabus, Gojko Adzic's Specification by Example, and public
-  documentation for Cucumber, Playwright, Cypress, Selenium, Testing
-  Library, Storybook, and Nx.
+  Level syllabus, Gojko Adzic's Specification by Example, published studies
+  of flaky tests, coverage, and test-suite reduction, NIST's combinatorial
+  testing guidance, and public documentation for Cucumber, Pact, Playwright,
+  Cypress, Selenium, Testing Library, Storybook, Jest, and Nx.
 - **Release engineering.** The DORA research program, Rebecca Wirfs-Brock's
-  agile landing zones, Trunk-Based Development, and Thoughtworks's
-  path-to-production mapping.
+  agile landing zones, Trunk-Based Development, Thoughtworks's
+  path-to-production mapping, the Git documentation, and accounts of
+  delivering with coding agents by Peter Steinberger, Thorsten Ball, Simon
+  Willison, and Amp.
 - **Software operations.** Kubernetes and Hangfire documentation on
   scheduled jobs.
 - **Project management.** Ryan Singer's Shape Up and Glen Alleman's
