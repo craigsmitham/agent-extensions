@@ -1,0 +1,27 @@
+{
+  "$schema": "https://axm.sh/schemas/skill.schema.json",
+  "owner": "@craigsmitham",
+  "type": "skill",
+  "name": "org-hq",
+  "version": "0.1.0",
+  "description": "Organize a company’s operations, client accounts, engagements and records so another operator can find and maintain them.",
+  "recommendedPacks": [
+    "@craigsmitham/packs/org-hq"
+  ],
+  "standalone": false,
+  "keywords": [
+    "headquarters",
+    "records",
+    "continuity",
+    "operations",
+    "clients",
+    "engagements"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "skills/org-hq"
+  }
+}

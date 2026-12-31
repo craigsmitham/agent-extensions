@@ -8,10 +8,14 @@ This repository is the authoritative source for the packages below. Personal,
 machine-specific, and private operational extensions are maintained separately
 and are not published from this repository.
 
+For the HQ family, see the [design](designs/hq.md) and [trial results](reviews/hq-trials.md). Use the local installation instructions in each pack until its first release.
+
 ## Packs
 
 | Pack | Purpose | Install |
 | --- | --- | --- |
+| [`org-hq`](./packs/org-hq/README.md) | Organize a company’s work, client accounts and records for handoff. | `axm install @craigsmitham/packs/org-hq` |
+| [`household-hq`](./packs/household-hq/README.md) | Organize shared household responsibilities and test a handoff. | `axm install @craigsmitham/packs/household-hq` |
 | [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and eleven explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
 | [`effect`](./packs/effect/README.md) | Adopt Effect v4 incrementally across TypeScript with a workspace rule and 38 checklists for design, implementation, maintenance, and review | `axm install @craigsmitham/packs/effect` |
 | [`docs`](./packs/docs/README.md) | Write, organize, and review documentation across domains in software engineering workspaces | `axm install @craigsmitham/packs/docs` |
@@ -29,6 +33,7 @@ and are not published from this repository.
 
 | Bundle | Purpose | Install |
 | --- | --- | --- |
+| [`hq`](./knowledge/hq/README.md) | Vocabulary, relationships, filing decisions and continuity for households and organizations. | `axm install @craigsmitham/knowledge/hq` |
 | [`effect`](./knowledge/effect/README.md) | Checklists to consult when designing, implementing, maintaining, or reviewing Effect v4 TypeScript | `axm install @craigsmitham/knowledge/effect` |
 
 ## Standalone skills

@@ -43,7 +43,9 @@
     "git-tidy": "workspace",
     "delivery": "workspace",
     "testing": "workspace",
-    "codify": "workspace"
+    "codify": "workspace",
+    "org-hq": "workspace",
+    "household-hq": "workspace"
   },
   "rules": {
     "use-effect": {
@@ -58,7 +60,10 @@
   "knowledge": {
     "docs": "workspace",
     "effect": "workspace",
-    "sdlc": "workspace"
+    "sdlc": "workspace",
+    "hq": "workspace",
+    "org-hq": "workspace",
+    "household-hq": "workspace"
   },
   "subagents": {
     "researcher": "workspace"
@@ -69,7 +74,9 @@
     "research": "workspace",
     "sdlc": "workspace",
     "software-maintenance": "workspace",
-    "agent-extension-engineering": "agentxm:@agentxm/packs/agent-extension-engineering"
+    "agent-extension-engineering": "agentxm:@agentxm/packs/agent-extension-engineering",
+    "org-hq": "workspace",
+    "household-hq": "workspace"
   },
   "owner": "@craigsmitham"
 }

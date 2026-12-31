@@ -1,0 +1,28 @@
+{
+  "$schema": "https://axm.sh/schemas/pack.schema.json",
+  "owner": "@craigsmitham",
+  "version": "0.1.0",
+  "description": "Set up, assess and maintain a headquarters for an organization.",
+  "type": "pack",
+  "name": "org-hq",
+  "dependencies": {
+    "@craigsmitham/knowledge/hq": "0.1.0",
+    "@craigsmitham/knowledge/org-hq": "0.1.0",
+    "@craigsmitham/skills/org-hq": "0.1.0"
+  },
+  "keywords": [
+    "headquarters",
+    "records",
+    "continuity",
+    "operations",
+    "clients",
+    "engagements"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "packs/org-hq"
+  }
+}

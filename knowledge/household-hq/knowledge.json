@@ -1,0 +1,32 @@
+{
+  "$schema": "https://axm.sh/schemas/knowledge.schema.json",
+  "owner": "@craigsmitham",
+  "name": "household-hq",
+  "version": "0.1.0",
+  "type": "knowledge",
+  "format": {
+    "name": "okf",
+    "version": "0.2"
+  },
+  "bundleRoot": "src",
+  "description": "Organize household records, responsibilities and routines so members can find what they need and keep private information separate.",
+  "recommendedPacks": [
+    "@craigsmitham/packs/household-hq"
+  ],
+  "keywords": [
+    "headquarters",
+    "records",
+    "continuity",
+    "household",
+    "family",
+    "routines"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "knowledge/household-hq"
+  },
+  "standalone": false
+}

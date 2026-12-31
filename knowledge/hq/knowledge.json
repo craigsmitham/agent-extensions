@@ -1,0 +1,31 @@
+{
+  "$schema": "https://axm.sh/schemas/knowledge.schema.json",
+  "owner": "@craigsmitham",
+  "name": "hq",
+  "version": "0.1.0",
+  "type": "knowledge",
+  "format": {
+    "name": "okf",
+    "version": "0.2"
+  },
+  "bundleRoot": "src",
+  "description": "Decide whose affairs a record concerns, where to keep it and how another person can find and use it.",
+  "recommendedPacks": [
+    "@craigsmitham/packs/org-hq",
+    "@craigsmitham/packs/household-hq"
+  ],
+  "keywords": [
+    "headquarters",
+    "records",
+    "continuity",
+    "responsibilities",
+    "information-architecture"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "knowledge/hq"
+  }
+}

@@ -26,5 +26,8 @@ Use `axm knowledge concepts --help` to search, read, and explore these bundles.
 | --- | --- |
 | [docs](knowledge/docs/src/index.md) | Explainers, authoring guides, and patterns for documentation across domains, including knowledge bases, product guides, and reusable checklists |
 | [effect](knowledge/effect/src/index.md) | Checklists to consult when designing, implementing, maintaining, or reviewing Effect v4 TypeScript |
+| [household-hq](knowledge/household-hq/src/index.md) | Organize household records, responsibilities and routines so members can find what they need and keep private information separate. |
+| [hq](knowledge/hq/src/index.md) | Decide whose affairs a record concerns, where to keep it and how another person can find and use it. |
+| [org-hq](knowledge/org-hq/src/index.md) | Organize a company’s operations, client accounts, engagements and records so another operator can find and maintain them. |
 | [sdlc](knowledge/sdlc/src/index.md) | The software development lifecycle and the path from implementing a change to confirming its effect in production. |
 <!-- /axm:knowledge -->

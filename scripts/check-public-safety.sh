@@ -145,9 +145,14 @@ find_authored_manifests() {
 expected=(
   knowledge/docs
   knowledge/effect
+  knowledge/household-hq
+  knowledge/hq
+  knowledge/org-hq
   knowledge/sdlc
   packs/docs
   packs/effect
+  packs/household-hq
+  packs/org-hq
   packs/research
   packs/sdlc
   packs/software-maintenance
@@ -161,10 +166,12 @@ expected=(
   skills/docs
   skills/generalize
   skills/git-tidy
+  skills/household-hq
   skills/improve
   skills/improve-whatever
   skills/modularize
   skills/okf
+  skills/org-hq
   skills/prune
   skills/reconcile
   skills/refresh
