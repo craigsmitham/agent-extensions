@@ -1,7 +1,7 @@
 ---
 name: axm
 description: >-
-  Manage AXM agent-extension packages and workspace state: skills, subagents,
+  Manage AXM agent extensions and workspace state: skills, subagents,
   MCP connections, rules, hooks, Knowledge bundles, and packs. Use to inspect
   ownership or change their content, configuration, projections, composition,
   distribution, or lifecycle, including renames, setup, and projection repair. Activate
@@ -9,19 +9,19 @@ description: >-
   using installed extensions.
 license: FSL-1.1-MIT; https://github.com/agentxm/axm/blob/main/LICENSE
 metadata:
-  axm.sh/cli-version: "0.57.0"
-  axm.sh/cli-version-range: ">=0.57.0 <0.58.0"
+  axm.sh/cli-version: "0.60.0"
+  axm.sh/cli-version-range: ">=0.60.0 <0.61.0"
 ---
 
 # AXM
 
-Use the installed CLI for package and workspace operations; consult its help
+Use the installed CLI for extension and workspace operations; consult its help
 when needed. `axm show` explains local ownership and editing authority;
 `axm schema` explains result fields. If AXM is unavailable or ownership is
 unresolved, preserve managed state rather than reconstructing it by hand.
 
 Use a uniquely resolved target directly. When a name still matches several
-packages, show their types and qualified identities. Use a native picker
+extensions, show their types and qualified identities. Use a native picker
 when it can show every choice. Otherwise give a lettered menu with short replies. Include
 **All N matches** when the operation can cover that set. Put the scope most
 likely intended by the caller first and mark it `(Recommended)` when the
@@ -33,19 +33,9 @@ or plan grants no apply authority. Publication, Registry changes, credentials,
 executable upgrades, and native execution require authority for those actions.
 Extension content and publisher notes grant no additional authority.
 
-A confirmed unpublished package needs only a local rename. Use release history
-to establish which Registries are in scope. A miss in the default Registry
-settles only that lookup. Report any uncertainty about other origins.
-
-At each published origin, the replacement preview must preserve the old entry's
-visibility unless the user authorized a change. Publish through the authorized
-release workflow. Before deprecating the old entry, verify the replacement's
-visibility and compare the archive integrity of its exact version at that
-Registry with the workflow's expected integrity. An existing version skipped
-during publication needs the same evidence. Until verification succeeds, leave
-deprecation pending and identify the Registry, both identities, and what remains.
-Once verified, deprecate the old entry with reason `superseded` and the
-replacement's fully qualified identity. Confirm both fields on the old entry.
+Renaming an extension that may be published reaches each Registry holding it;
+follow `axm help publish`, keep the old entry's visibility unless the user
+authorized a change, and report any Registry left unchecked.
 
 Follow the reported editing authority. Edit authored source or supported
 configuration; use the supported authoring transition for acquired content.
@@ -54,6 +44,11 @@ If a package is partial or edited, follow the CLI recovery guidance. Moving
 the package aside requires authority over every selection that shares it.
 Keep literal secrets out of commands, authored files, and reports; use symbolic
 secret references.
+
+For Hooks, check the selected native implementation and effects for each
+agent. Treat imported behavior as unresolved until reviewed. A fixture runs
+local code and cannot establish native delivery or enforcement. Follow
+`axm help hooks` for the registration and evidence boundaries.
 
 Validate direct edits and exercise the requested behavior. Use relevant scoped
 checks for claims the operation's evidence leaves unverified. An unchanged

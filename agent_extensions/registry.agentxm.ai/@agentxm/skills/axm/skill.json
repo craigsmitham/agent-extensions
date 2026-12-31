@@ -3,8 +3,8 @@
   "owner": "@agentxm",
   "type": "skill",
   "name": "axm",
-  "version": "0.57.0",
-  "description": "Broad, bounded extension management for canonical packages, workspace state, agent projections, composition, installation, distribution, and lifecycle",
+  "version": "0.60.0",
+  "description": "Broad, bounded extension management for canonical extensions, workspace state, agent projections, composition, installation, distribution, and lifecycle",
   "keywords": [
     "agent-extensions",
     "skills",
@@ -23,6 +23,6 @@
   "homepage": "https://axm.sh",
   "license": "FSL-1.1-MIT",
   "publish": {
-    "exclude": ["/AGENTS.md", "/evals/"]
+    "exclude": ["/AGENTS.md"]
   }
 }
