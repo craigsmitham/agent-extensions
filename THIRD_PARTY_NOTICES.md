@@ -183,6 +183,11 @@ Its [package README](skills/generalize/README.md)
 links the sources and explains each contribution. No source text or code is
 vendored; the package's original instructions and explanatory prose use MIT.
 
+## Rebuild tests
+
+The [skill](skills/rebuild-tests/README.md) draws on John McDowell’s
+[account of Fin’s test suite experiment](https://fin.ai/blog/should-you-rewrite-your-whole-test-suite).
+
 ## SDLC knowledge
 
 The `sdlc` knowledge bundle covers seven software-engineering disciplines.
@@ -222,8 +227,7 @@ metadata gives the full record.
   Level syllabus, Gojko Adzic's Specification by Example, published studies
   of flaky tests, coverage, and test-suite reduction, NIST's combinatorial
   testing guidance, and public documentation for Cucumber, Pact, Playwright,
-  Cypress, Selenium, Testing Library, Storybook, Jest, and Nx. The rebuild
-  guide draws on John McDowell’s [account of Fin’s test suite experiment](https://fin.ai/blog/should-you-rewrite-your-whole-test-suite).
+  Cypress, Selenium, Testing Library, Storybook, Jest, and Nx.
 - **Release engineering.** The DORA research program, Rebecca Wirfs-Brock's
   agile landing zones, Trunk-Based Development, Thoughtworks's
   path-to-production mapping, the Git documentation, and accounts of

@@ -36,9 +36,9 @@ own constraints.
 Ask “Which of these checkout tests catch the same failure?” or invoke `$testing` to review the suite using the [testing guidance](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/index.md).
 
 Explicitly invoke `$rebuild-tests packages/checkout` to try a fresh suite
-for checkout, or `$rebuild-tests` for the entire repository. The agent
-[compares the suites](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/rebuilding-a-test-suite.md)
-and leaves a replacement for review only if it demonstrates a material
+for checkout, or `$rebuild-tests` for the entire repository. The
+[standalone skill](https://github.com/craigsmitham/agent-extensions/tree/main/skills/rebuild-tests)
+leaves a replacement for review only if it demonstrates a material
 improvement while preserving protection against consequential failures.
 
 Ask “Can this change land?” or “Ship this fix” and the model can invoke the **delivery** skill directly. Calling `$delivery` uses the same behavior. Use its two named modes to work on the delivery process itself.
@@ -49,6 +49,14 @@ Ask “Can this change land?” or “Ship this fix” and the model can invoke 
 Ordinary requests such as “Where are releases waiting?” and “Speed up our pre-push checks” work too.
 
 The shared knowledge bundle supports lookup by activity or by discipline. It covers business analysis, requirements engineering, architecture and design, software testing, release engineering, software operations, and project management. [Knowledge index](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/index.md)
+
+## Upgrade from SDLC 2.2
+
+The comparison procedure now lives in the
+[skill instructions](https://github.com/craigsmitham/agent-extensions/blob/main/skills/rebuild-tests/src/SKILL.md).
+Use that link in place of saved lookups for the retired test suite rebuild
+guide. The pack pairs the standalone skill with version 3 of the knowledge
+bundle. The invocation is unchanged.
 
 ## Upgrade from SDLC 1.x
 
@@ -68,4 +76,4 @@ If you installed the knowledge bundle directly, install `@craigsmitham/knowledge
 
 ## License
 
-The pack and both skills use MIT. The knowledge bundle identifies the Creative Commons licenses for each section.
+The pack and its three skills use MIT. The knowledge bundle identifies the Creative Commons licenses for each section.
