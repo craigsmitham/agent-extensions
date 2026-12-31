@@ -46,6 +46,20 @@ Five fresh Codex CLI sessions exercised the revised `org-hq` pack installed alon
 
 A repository for every order would fail the second case. A workspace shared solely on the strength of a brand would fail the first and fourth. Check the actual resulting files in addition to the assistant's reply. The local paths in these trials did not test access isolation.
 
+## Handoff after a split
+
+On December 31, 2026 a fresh reader used the revised setup guide in a clean
+local installation of the three organization pack members. The authoring
+source was outside the consumer. The reader opened the installed skill,
+setup and handoff guides, and shared placement and handover guidance.
+
+Two fictional studio clients had separate order guides. Only the former
+shared notebook explained how to record weekly proofs for one client.
+The reader identified the missing instructions and progress log, kept
+the signed orders with the bookkeeper and left the second client's
+working procedure intact. This tested judgment from the stated facts.
+It did not test access to the bookkeeper's records or a live transfer.
+
 ## Earlier runtime trials
 
 Fresh ephemeral Codex CLI 0.180.0 sessions used the projected skills, local AXM lookups and fictional data. Sessions ignored user configuration, used no web search and ran read-only except for designated writable trials. The table summarizes observed responses and tool traces across draft revisions. File checks in the writable cases covered the selected record and the neighboring record where present.

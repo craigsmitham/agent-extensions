@@ -99,7 +99,11 @@ collection. Use a boundary that actually enforces the required access.
 3. For an authorized migration, compare each destination with the
    inventory. Verify that terms, decisions, active work and outstanding
    obligations are retrievable without unrelated client information.
-4. Update the client and project directories. Where authorized, point
+4. Try a routine update with the former workspace closed. Can the next
+   operator find the procedure and tell where to record the result? Move
+   missing instructions to the current guide. For a restricted original,
+   keep a retrieval route and say who can provide the record.
+5. Update the client and project directories. Where authorized, point
    old routes to the new entrances. Preserve historical evidence. Review
    retirement and permission changes separately.
 
