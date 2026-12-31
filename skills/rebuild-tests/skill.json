@@ -3,7 +3,7 @@
   "owner": "@craigsmitham",
   "type": "skill",
   "name": "rebuild-tests",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rebuild a test suite from the behaviors it protects and compare the replacement with the original.",
   "license": "MIT",
   "homepage": "https://github.com/craigsmitham/agent-extensions",
@@ -12,7 +12,7 @@
     "url": "https://github.com/craigsmitham/agent-extensions",
     "directory": "skills/rebuild-tests"
   },
-  "standalone": false,
+  "standalone": true,
   "recommendedPacks": [
     "@craigsmitham/packs/sdlc"
   ],

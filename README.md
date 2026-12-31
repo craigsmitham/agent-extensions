@@ -52,6 +52,7 @@ For the HQ family, see the [design](designs/hq.md) and [trial results](reviews/h
 | [`reuse`](./skills/reuse/README.md) | Adapt a codebase or a specified part to use suitable existing capabilities with less maintenance burden. | `axm install @craigsmitham/skills/reuse` |
 | [`improve`](./skills/improve/README.md) | Improve a codebase or a specified part with evidence-backed gains in fitness for its intended purpose. | `axm install @craigsmitham/skills/improve` |
 | [`prune`](./skills/prune/README.md) | Prune a codebase or a specified part by removing unnecessary elements and their associated maintenance burden. | `axm install @craigsmitham/skills/prune` |
+| [`rebuild-tests`](./skills/rebuild-tests/README.md) | Rebuild a test suite from the behaviors it protects and compare the replacement with the original. | `axm install @craigsmitham/skills/rebuild-tests` |
 | [`temporal-dates`](./skills/temporal-dates/README.md) | Implements and reviews JavaScript Temporal date, time, timezone, duration, calendar, and interoperability code after Temporal is selected, including scoped Temporal value models inside Effect programs | `axm install @craigsmitham/skills/temporal-dates` |
 | [`okf`](./skills/okf/README.md) | Authors, reviews, converts, maintains, and validates OKF v0.2 bundles and application profiles | `axm install @craigsmitham/skills/okf` |
 | [`devops-docs`](./skills/devops-docs/README.md) | Set up, discover, author, and maintain engineering and operations documentation for software products | `axm install @craigsmitham/skills/devops-docs` |
