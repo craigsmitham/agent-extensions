@@ -34,6 +34,21 @@ check_consumer() {
     done
     test "$(find agent_extensions -name knowledge.json | wc -l)" -eq "$(($# + 1))"
   )
+  if [[ $# -eq 1 ]]; then
+    # Also test the local member fallback under workspace lint.
+    git init -q "$dest-direct"
+    (
+      cd "$dest-direct"
+      mv "$dest-source" source
+      axm install ./source --agent codex --skill "$1" --knowledge "$1" --knowledge hq --offline --non-interactive
+      mv source "$dest-source"
+      axm lint --strict --offline
+      axm sync --preview --offline
+      axm check --all --strict --offline
+      cmp ".agents/skills/$1/SKILL.md" "$dest/.agents/skills/$1/SKILL.md"
+      axm knowledge concepts get "@craigsmitham/knowledge/$1#glossary" --offline >/dev/null
+    )
+  fi
 }
 
 check_consumer company org-hq

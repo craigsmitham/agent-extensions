@@ -16,6 +16,20 @@ axm install ./source --pack org-hq --pack household-hq --agent codex --non-inter
 
 A combined trial with a source outside the project failed on source authority. Installing the external packs sequentially also produced conflicting path spellings for the shared member. An in-project source resolved both selections in one operation. This finding applies to local path installs. The repository's bundled AXM authoring skill requires 0.57.x, so use the matching CLI for repository-wide strict checks. Consumer projects need no bundled authoring skill.
 
+## Local install limitation
+
+With AXM 0.60.0, `axm check --all --strict` and a sync preview accepted the installed packs, while `axm lint --strict` reported `workspace/packs-declarations-valid` for AXM’s own local pack path. Keeping the source present did not change the result. A trial unpack produced registry references for unpublished members. Avoid unpacking this development install.
+
+For a project requiring clean workspace lint before a release, select the exact three members together from the same source in a fresh workspace. For example:
+
+```sh
+axm install ./source --agent codex --skill org-hq --knowledge org-hq --knowledge hq --offline --non-interactive
+axm lint --strict
+axm sync --preview --offline
+```
+
+For a household replace both instances of `org-hq` with `household-hq`. This preserves the skill and knowledge but does not track the pack as a unit. Keep the source revision and switch to the pack when a published install has been tested.
+
 ## Runtime trials
 
 Fresh ephemeral Codex CLI 0.180.0 sessions used the projected skills, local AXM lookups and fictional data. Sessions ignored user configuration, used no web search and ran read-only except for designated writable trials. The table summarizes observed responses and tool traces across draft revisions. File checks in the writable cases covered the selected record and the neighboring record where present.
