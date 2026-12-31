@@ -3,7 +3,7 @@ type: Reference
 title: Business terms in an HQ
 description: Distinguish a company from a brand, a client from a contact and an engagement from a project.
 status: draft
-tags: [organization, business, glossary, client, account, engagement, contract, deliverable]
+tags: [organization, business, glossary, client, counterparty, engagement, contract, deliverable]
 ---
 
 # Business terms in an HQ
@@ -26,7 +26,9 @@ work. Check local terminology and the records behind it.
 
 | Role | How to recognize it |
 | --- | --- |
-| Client | The person or organization whose commission you accept. Name the party that contracts for the work and any other recipient separately when they differ. |
+| Client | The person or legal entity that contracts with you for the work. Identify each client from the governing agreement. A trade name can help find a client. |
+| Recipient | The person or organization receiving the work. A school receiving a donated design may have no role in commissioning it. |
+| Payer | Whoever is responsible for payment under the agreed terms. The invoice may go to a separate processing desk. |
 | Counterparty | The party on the other side of a particular agreement. Name each one if there are several. |
 | Contact | A person you work through. Record what they handle and any evidence of authority to approve changes. |
 | Vendor | A supplier of goods or services to the organization. |
@@ -40,8 +42,8 @@ where access permits. Keep each set of terms with its own transaction.
 
 | Term | How to recognize it |
 | --- | --- |
-| Client account | A relationship managed together, sometimes across several contracting parties. Qualify “account” where a billing customer, financial account or service login could also fit. |
-| Engagement | An agreed undertaking to serve a client. A proposal stays prospective until there is evidence of agreement. |
+| Engagement | An agreed scope of work for a client, such as an installation or ongoing support. A proposal stays prospective until there is evidence of agreement. |
+| Project | Use a project within an engagement when a particular outcome needs its own plan or completion check. Routine support may have none. Internal projects can also stand alone. |
 | Contract | An agreement intended to create enforceable commitments. Record its stated parties, scope and status. Refer disputes about legal effect to the responsible reviewer. |
 | Master agreement | Terms intended to apply across specified work. Check which assignments fall under it. |
 | Statement of work (SOW) | A description of a particular scope, often including deliverables, dates, fees and a reference to governing terms. Track its approval separately from the master agreement. |

@@ -1,7 +1,7 @@
 ---
 type: Guide
 title: Keep client work up to date
-description: Open a client account, record a change of terms or parties, and close work without losing obligations.
+description: Set up a client workspace, record changes to parties or terms and close work without losing obligations.
 status: draft
 tags: [engagement, onboarding, client, closeout, counterparty, amendment, archive, contract]
 ---
@@ -12,26 +12,27 @@ When a commission arrives or changes, update the part of the HQ that
 answers “What are we responsible for now?” Keep evidence of how the answer
 changed. Use [the relationship model](client-work.md) for billing and scope.
 
-## Open the relationship
+## Find the client and open the work
 
-Search the account directory by the name people use and by the named
-parties. Confirm identity before merging similar names. Reuse an account
-when its lead manages the relationship together. For distinct audiences
-or responsibilities, [choose a safe home](setup.md) before adding details.
+Check the governing agreement for the client, then look up that person
+or entity in the company directory. Search familiar names, including
+earlier names. Reuse the [client workspace](setup.md#one-workspace-per-client)
+for a repeat order. Start one for a new client. Keep an unconfirmed
+lead or ambiguous proposal in a restricted location until the party is clear.
 
 Capture the smallest entry another operator can use.
 
 | Entry | Include when relevant |
 | --- | --- |
-| Account | Familiar name and aliases, lead, participating organizations, contacts and their roles, access scope, links to assignments |
-| Engagement | Purpose, status and dates, providing and client parties, recipient, lead, linked projects, outputs, open decisions |
+| Client | Contracting name, verified aliases, lead, contacts and their roles, access scope, links to engagements |
+| Engagement | Purpose, status and dates, provider and client, recipient, lead, linked projects, outputs, open decisions |
 | Evidence | Source and version for scope, approval, terms and changes, who can retrieve it and where |
 | Follow-through | Obligations, responsible person, next event, location of the actual task or recurring reminder |
 
 Identify prospective work separately. If a proposal is accepted, record
 what demonstrates acceptance, when it applies and who is responsible for
 delivery. Link to the appropriate billing record and procedures. Reuse
-a general onboarding checklist by linking to it from each account.
+a general onboarding checklist by linking to it from each client workspace.
 
 ## Record a change
 
@@ -44,8 +45,10 @@ For example, the buyer for a travelling exhibit changes partway through
 production. A signed change names the museum as buyer for installations
 from 1 June. It leaves payment for fabrication with the festival.
 
-- Preserve the original commission and link the change with its effective
-  date. Keep fabrication and installation distinct, even on a single project.
+- Keep the original commission and fabrication terms in the festival’s
+  workspace. Use the museum’s workspace for the installation from 1 June.
+  Link to the change from both where permitted. Keep the effective date
+  explicit even when one project spans the transition.
 - Update affected work, billing references and open obligations. Check work
   already performed, future work and anything spanning the date separately.
 - If the change is still a draft, record the proposal and who can resolve
@@ -56,8 +59,8 @@ from 1 June. It leaves payment for fabrication with the festival.
   based on the draft.
 
 An amendment may revise an existing engagement. An independently accepted
-maintenance service following installation can be a new engagement on the
-same account. Keep unrelated accounts and prior commissions unchanged.
+maintenance service following installation can be a new engagement for the
+same client. Keep unrelated clients and prior commissions unchanged.
 
 ## Close the work
 
@@ -65,11 +68,13 @@ Check acceptance, unfinished deliveries, final billing status, outstanding
 access reviews, warranties and record custody. Assign each remaining action
 to a person or role with a follow-up route. Record which work ended, when,
 on what evidence and which obligations survive. Keep separate states for
-the project, engagement and account.
+the project, engagement and client.
 
 A completed build can have an open warranty. Archive the project view,
-keep the warranty in the current follow-up list and leave the account
-reachable while other services continue. Follow the organization’s existing
+keep the warranty in the current follow-up list and leave other services
+active. Before archiving an entire client workspace, check for remaining
+obligations and preserve an entry in the company directory with an outcome,
+dates and an authorized retrieval route. Follow the organization’s existing
 retention decisions. Closing an entry grants no authority to dispose of
 records, revoke access or settle a balance.
 

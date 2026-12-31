@@ -4,7 +4,7 @@
   "type": "skill",
   "name": "org-hq",
   "version": "0.1.0",
-  "description": "Organize a company’s operations, client accounts, engagements and records so another operator can find and maintain them.",
+  "description": "Organize work by contracting client, connect each engagement to its agreements and hand off ongoing company operations.",
   "recommendedPacks": [
     "@craigsmitham/packs/org-hq"
   ],

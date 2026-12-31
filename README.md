@@ -14,7 +14,7 @@ For the HQ family, see the [design](designs/hq.md) and [trial results](reviews/h
 
 | Pack | Purpose | Install |
 | --- | --- | --- |
-| [`org-hq`](./packs/org-hq/README.md) | Organize a company’s work, client accounts and records for handoff. | `axm install @craigsmitham/packs/org-hq` |
+| [`org-hq`](./packs/org-hq/README.md) | Organize company operations and give each contracting client a clear home for their work. | `axm install @craigsmitham/packs/org-hq` |
 | [`household-hq`](./packs/household-hq/README.md) | Organize shared household responsibilities and test a handoff. | `axm install @craigsmitham/packs/household-hq` |
 | [`software-maintenance`](./packs/software-maintenance/README.md) | A standing rule to minimize conceptual complexity and eleven explicitly invoked skills for software maintenance. | `axm install @craigsmitham/packs/software-maintenance` |
 | [`effect`](./packs/effect/README.md) | Adopt Effect v4 incrementally across TypeScript with a workspace rule and 38 checklists for design, implementation, maintenance, and review | `axm install @craigsmitham/packs/effect` |

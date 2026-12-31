@@ -33,7 +33,7 @@ ownership of the work or the reader’s route calls for it.
 | --- | --- | --- |
 | Company | Identity, purpose, operating entities, governance | Formation and governing records in their custody system |
 | People | Who does what, coverage during absence | Restricted personnel files with their administrator |
-| Clients | Account directory, leads, current work | Per-account engagements and party-specific arrangements |
+| Clients | Contracting names, aliases, relevant connections, leads and links to client workspaces | Engagements and terms by client |
 | Vendors | Suppliers, service owners, renewal contacts | Purchasing records and applicable agreements |
 | Projects | Outcomes, leads, progress and links across work | The team’s plans and task system |
 | Operations | Repeated work, procedures, responsibility for exceptions | Client-specific deviations with the engagement |
@@ -48,6 +48,32 @@ ownership. Skip a client directory when there are no clients. An owner’s
 company guide can link to a restricted payroll system without exposing
 personnel details.
 
+## One workspace per client
+
+Use the person or entity that contracts with you as the boundary for
+client work. Give each client one place to start. The normal path is
+**Company → Client → Engagement → Project**, with a project only when
+an outcome needs separate management. Keep related clients easy to find
+through an HQ directory entry for each, with verified aliases or a short
+description of the connection when useful. Avoid inferring ownership
+from a shared address, contact or brand.
+
+For example, a consultancy might use `client-garden-learning`. Choose a
+short, stable name based on the contracting client. Keep the exact name
+in the guide. Use the same familiar headings or paths for every client.
+
+| Reader’s question | Example location | Include |
+| --- | --- | --- |
+| Who is this and what is happening? | `README.md` | Client, other names, lead, contacts, current and closed work, next review and access limits |
+| Which terms apply? | `agreements.md` | Scope, effective dates, changes and routes to controlled originals |
+| How do we bill? | `billing.md` | Customer record, invoice route, exceptions and checks against each engagement |
+| What did we promise? | `engagements/<name>/` | Agreed work, decisions, status, deliverables, obligations, optional projects and next action |
+
+Small clients can use a single page with these headings. Add separate
+files only as needed. Keep a payment authorization with the correct
+customer in restricted storage. Keep company procedures in HQ. An
+operator should be able to take over one client without opening another.
+
 ## Decide where the work happens
 
 Apply the general placement rules in `@craigsmitham/knowledge/hq#placement`.
@@ -57,13 +83,25 @@ collection. Use a boundary that actually enforces the required access.
 | Situation | Practical arrangement | Reconsider when |
 | --- | --- | --- |
 | A sole designer works directly with three clients. | Keep one private HQ. Give each client a section and link to separate delivery folders. | A client needs access or independent handoff becomes difficult. |
-| A consultancy assigns permanent teams to accounts. | Use an HQ directory and a home per independently run account. Keep company procedures in HQ and exceptions with the work. | Two assignments under one account require conflicting access. Separate the affected work, even if the commercial relationship continues. |
+| A consultancy hands off clients independently. | Use one private repository per client, such as `client-<name>`. Verify inherited access. | Different teams require different permissions within a client. Keep one entry point and restrict the affected work separately. |
 | A workshop develops its own inventory app. | Keep purpose, support owner and a link in HQ. Let the product team maintain builds and releases in its own repository. | Independent product work ends. Preserve a route to maintenance or retirement records. |
 | A cooperative operates a shop and a classroom. | Give each area its own schedule, procedures and lead. Keep shared purchasing in one place. | A new legal operator takes over the classroom. Recheck parties, custody, access and obligations. |
 
-A new client, agreement or product name can fit an existing structure.
-Before creating another home, describe what will move, who will maintain
-it, how readers will find it and what the additional separation buys them.
+## Split a combined collection
+
+1. Match each engagement to the [applicable agreement](client-work.md).
+   Identify what belongs to each client, what is common to the business
+   and what needs review. Keep uncertain material restricted.
+2. Check incoming links, permissions and history. Where history mixes
+   audiences, use clean destinations with reviewed context and references
+   to the originals. Copying a repository and removing files can still
+   expose prior versions.
+3. For an authorized migration, compare each destination with the
+   inventory. Verify that terms, decisions, active work and outstanding
+   obligations are retrievable without unrelated client information.
+4. Update the client and project directories. Where authorized, point
+   old routes to the new entrances. Preserve historical evidence. Review
+   retirement and permission changes separately.
 
 ## Separate company work from an owner’s personal files
 

@@ -45,8 +45,8 @@ agent-extension-engineering = { package = "registry.agentxm.ai/@agentxm/packs/ag
 contract = 1
 
 [projections.knowledge.units."AGENTS.md"]
-gen = "sha256:ab83447ab775ea6ce134009752ba9f2929c89e7541662c0f0ba1ccdabb327598"
-output = "sha256:585ff3592eba21fcb18f122a836c348596cb7184038aa004011df524b9edf833"
+gen = "sha256:1cd78a93d71382768375e25b21a4b54107e92747a87934228fe971da481b4285"
+output = "sha256:2b2f8bbcac5425a683059bebb11cde5c9a9e229cddd284c6c7d2810735000ad8"
 
 [projections.instructions]
 contract = 1

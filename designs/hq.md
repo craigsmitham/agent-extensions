@@ -21,9 +21,20 @@ The local entrance names the scope, intended readers, important subjects, system
 
 The area tables provide a filing vocabulary. The relationship tables describe how to connect subjects across areas. Neither requires a folder per category or a database schema. Shared identity and placement constraints apply in both domains. An individual implementation chooses meaningful names, storage and navigation. A familiar local term can be retained with its meaning recorded when it differs.
 
+## From company to client to engagement
+
+A photographer sells prints and runs workshops under the same festival banner. The museum hires the photographer for prints. A school hires them for workshops. The operator needs two places to work and one way to find both by the festival name.
+
+1. In the company directory, list the museum and school as clients. Include the festival as a search term with a short explanation where disclosure is appropriate.
+2. Give each client its own section or repository. Under the museum, connect the print order to the governing agreement and billing instructions. A repeat order belongs there too.
+3. Record the workshop obligation under the school. A project can coordinate a particular outcome when that helps. The client directory alone is enough for someone looking up where to start.
+4. Keep the festival connection in the company directory. Someone covering the school should be able to work without learning about the museum's commercial terms.
+
+A shared name, an introduction or common ownership does not establish who hired the business. Organizing first by a commercial relationship forced operators to select a client a second time and made independent handoffs harder. A single agreement naming multiple parties still needs one controlled original and an explicit assignment of each obligation. The [client guidance](../knowledge/org-hq/src/client-work.md) owns those decisions.
+
 ## Why two packs
 
-A studio wants to distinguish clients using one trade name. A family wants a temporary caregiver to have only the information they need. Each should be able to install the relevant guidance alone. Each routing skill needs the shared model and one domain. Both packs therefore include the same shared bundle directly. The shared bundle also works for direct lookup. Give changes to evidence handling one home there. A new way to classify a client account should affect only organizational guidance.
+A studio wants to distinguish clients using one trade name. A family wants a temporary caregiver to have only the information they need. Each should be able to install the relevant guidance alone. Each routing skill needs the shared model and one domain. Both packs therefore include the same shared bundle directly. The shared bundle also works for direct lookup. Give changes to evidence handling one home there. A change to how a business organizes client work should affect only organizational guidance.
 
 Skills select setup, explanation, assessment, organization, maintenance or verification from the requested result. Advice ends without edits. A change request carries forward accepted scope. A guide to invoicing grants no authority to send an invoice. Local procedures may have additional approval steps.
 
@@ -34,7 +45,8 @@ Use format-independent concepts. The distributed knowledge uses OKF 0.2 for disc
 | Situation | Expected outcome | Counterexample to catch |
 | --- | --- | --- |
 | One owner keeps personal papers beside business files | Separate the audiences and preserve the sources | Copying the entire folder into company storage |
-| A curator orders work for two organizations | Identify the parties and invoice instructions per assignment | Treating the shared contact as the payer |
+| A curator orders work for two organizations | Find two clients by the same search term and trace each invoice separately | Treating the shared contact as the payer |
+| One client commissions a second piece | Reuse the client workspace and identify the applicable terms | Creating a client for each order |
 | A product team closes a release | Keep the ongoing support responsibility | Removing the only support route |
 | A second caregiver joins | Keep existing assignments unless a replacement is documented | Dropping the original caregiver |
 | One policy covers two cars | One maintained record with two routes, preserving the prior period | Applying the new policy to an earlier incident |

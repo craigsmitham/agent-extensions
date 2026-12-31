@@ -3,7 +3,7 @@ name: org-hq
 description: >-
   Set up, explain, assess, organize, maintain or verify an organization’s HQ.
   Use for company operating guides, separating business and personal files,
-  client account boundaries, tracing engagements to counterparties and terms,
+  client workspaces, separating clients under one brand, tracing engagements to agreements,
   or checking whether someone can take over operations. Excludes issuing
   invoices, negotiating agreements and performing the work being documented.
 license: CC-BY-SA-4.0
@@ -19,7 +19,11 @@ carries the accepted findings and scope forward.
 ## Find the scope and the outcome
 
 Use the stated scope and available HQ declaration, instructions and directories
-to identify the organization, account or work. Respect local conventions.
+to identify the organization, contracting client or work. Respect local conventions.
+Organize client work by the person or entity hiring the organization. Use
+shared names or contacts as search clues. Check the governing evidence
+before assigning work. For a shared agreement, consult the client work
+guidance before allocating obligations or recommending a billing route.
 Use an unambiguous match. For an absent existing target, report the gap.
 When several plausible matches would change the answer or edit, use available
 evidence to narrow them and ask only for the missing distinction. A new HQ
@@ -53,7 +57,7 @@ identity, explain what is blocked and preserve the target.
 | --- | --- |
 | Business names, roles and terminology | `@craigsmitham/knowledge/org-hq#glossary` |
 | Scope, parties, applicable agreement or billing evidence | `@craigsmitham/knowledge/org-hq#client-work` |
-| Areas, client or product repositories, separating a business from personal files | `@craigsmitham/knowledge/org-hq#setup` |
+| Areas, client or product repositories, splitting mixed client or personal files | `@craigsmitham/knowledge/org-hq#setup` |
 | Opening, changing or closing client work | `@craigsmitham/knowledge/org-hq#engagements` |
 | Assessing or testing a business handoff | `@craigsmitham/knowledge/org-hq#handoff` |
 | Shared terms and kinds of work | `@craigsmitham/knowledge/hq#glossary` |

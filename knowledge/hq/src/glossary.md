@@ -49,7 +49,7 @@ A **headquarters (HQ)** is the starting place for understanding and managing a d
 | Record | Information kept to document what happened or was agreed. A ledger entry can be a record without a separate document. |
 | Evidence | Material supporting a specific claim. A receipt supports payment, but service quality may remain unknown. |
 | System | A tool, service or physical arrangement where work happens or records live. |
-| Account | Qualify this word. A service account provides a way into a system, a financial account holds financial activity, and a client account groups business dealings. |
+| Account | Name the kind of account. A service account provides a way into a system. A financial account records financial activity. An entry in a billing system identifies the customer there and may use a different name from the agreement. |
 | Repository | A managed store of related material with its own access and change history. |
 | Collection | A grouping of related items within a store, such as appliance warranties. |
 | Authoritative source | Where a particular question is settled. A system of record is the designated system for maintaining a particular kind of information. |

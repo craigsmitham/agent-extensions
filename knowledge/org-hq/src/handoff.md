@@ -18,6 +18,7 @@ the intended permissions establishes reader access.
 | Ask | Evidence that would settle it | A useful variation |
 | --- | --- | --- |
 | Who should receive the invoice for this job? | Trace the date and assignment to the relevant parties, billing instruction and customer entry. | Try two commissions under [one trade name](client-work.md). A draft with another name should leave the confirmed answer intact. |
+| Can one client be handed over independently? | Find current work, governing terms, billing route and open decisions from that client’s guide alone or via authorized company systems. | Two clients share a brand. Check that each reader can follow the correct route without seeing the other client’s material. |
 | What still needs attention on a finished project? | Reach acceptance evidence and the person tracking any unresolved obligation. | The build ended last month and support continues. |
 | Who trains a new operator? | Find a lead, the current procedure, where exceptions are recorded and an authorized substitute. | Follow the route without access to the founder’s personal files. |
 | Which product team handles this report? | Find the product owner, current support route and any customer-specific promise. | Try a retired version still covered by a service agreement. |

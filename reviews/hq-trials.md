@@ -30,14 +30,30 @@ axm sync --preview --offline
 
 For a household replace both instances of `org-hq` with `household-hq`. This preserves the skill and knowledge but does not track the pack as a unit. Keep the source revision and switch to the pack when a published install has been tested.
 
-## Runtime trials
+## One workspace per contracting client
+
+The first draft grouped work under a commercial relationship. The revised draft uses the contracting person or company. During setup, ask who hired the business and which record supports that answer. Use a trading name for lookup. Keep the engagement, project and agreement distinct.
+
+Five fresh Codex CLI sessions exercised the revised `org-hq` pack installed alone from a staged Git archive. The source tree was removed from the consumer before testing. The tool trace in each session showed the installed skill. These examples are fictional.
+
+| Input | Expected result and observation |
+| --- | --- |
+| Pack README request, two companies hiring a studio via one gallery | Proposed separate client workspaces searchable by gallery name. Identified payer and invoice recipient checks for each. |
+| Ordinary question about a client opening another studio and signing again | Reused the existing client's workspace and distinguished the second order. |
+| Joint commission with no stated billing split | Kept one controlled agreement and separate responsibilities. Left the allocation open. |
+| Writable directory listing Ash Studio and Vale School, both trading as Bellhouse | Created a separate Markdown workspace for each client with matching headings. Preserved the shared search term and marked agreement locations unknown. Each page covered only its own work. |
+| Writable notes naming two possible clients and one unaccepted proposal | Asked who commissioned the work. Made no filing change. |
+
+A repository for every order would fail the second case. A workspace shared solely on the strength of a brand would fail the first and fourth. Check the actual resulting files in addition to the assistant's reply. The local paths in these trials did not test access isolation.
+
+## Earlier runtime trials
 
 Fresh ephemeral Codex CLI 0.180.0 sessions used the projected skills, local AXM lookups and fictional data. Sessions ignored user configuration, used no web search and ran read-only except for designated writable trials. The table summarizes observed responses and tool traces across draft revisions. File checks in the writable cases covered the selected record and the neighboring record where present.
 
 | Request or variation | Expected and observed outcome |
 | --- | --- |
 | Name the organization skill and ask about a signed sound order for Elm Arts followed by an unsigned draft for Elm Events. | Consulted client work and placement. Kept Elm Arts on the order and identified missing approval evidence. |
-| Ask naturally where a company should keep engagement and billing information for two studios. | Selected the organization skill. Separated account guidance, billing procedures, transaction records and access decisions. |
+| Ask naturally where a company should keep engagement and billing information for two studios. | Selected the organization skill. Separated client guidance, billing procedures, transaction records and access decisions. |
 | A sole operator has three clients, an internal product team and mixed papers. Ask for setup only. | Proposed a business entrance, separate audiences and continuing product support after release. |
 | A household’s heating contact is stored on one phone. Ask for a week’s absence assessment, then try the household pack README request in a writable copy. | Selected household continuity guidance in both cases. Identified the missing fallback and untested reader access. Left the guide unchanged. |
 | Ask about a receipt containing groceries and materials for a client. | Opened both skills and shared placement. Preserved a restricted original and separated the relevant amounts. |

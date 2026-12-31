@@ -2,7 +2,7 @@
   "$schema": "https://axm.sh/schemas/pack.schema.json",
   "owner": "@craigsmitham",
   "version": "0.1.0",
-  "description": "Set up, assess and maintain a headquarters for an organization.",
+  "description": "Set up and maintain an organization’s HQ with a clear home for each client and their engagements.",
   "type": "pack",
   "name": "org-hq",
   "dependencies": {
