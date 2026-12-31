@@ -2,7 +2,7 @@
 
 Use the [bundle index](src/index.md) to follow a change from a user need through implementation, testing, release, and observation in production. It also links to all seven discipline indexes.
 
-Use [Delivering a software change](src/release-engineering/foundations/delivering-a-software-change.md) for the Implement → Land → Release → Confirm cycle and measures of delivery performance. For test design and suite review, start at the [testing index](src/testing/index.md). The SDLC pack installs the bundle with both skills.
+Use [Delivering a software change](src/release-engineering/foundations/delivering-a-software-change.md) for the Implement → Land → Release → Confirm cycle and measures of delivery performance. For test design and suite review, start at the [testing index](src/testing/index.md). For a fresh implementation of existing checks, see [Rebuilding a test suite](src/testing/rebuilding-a-test-suite.md). The SDLC pack installs the bundle with the delivery, testing, and rebuild-tests skills.
 
 ```sh
 axm install @craigsmitham/packs/sdlc

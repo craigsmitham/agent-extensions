@@ -35,6 +35,12 @@ own constraints.
 
 Ask “Which of these checkout tests catch the same failure?” or invoke `$testing` to review the suite using the [testing guidance](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/index.md).
 
+Explicitly invoke `$rebuild-tests packages/checkout` to try a fresh suite
+for checkout, or `$rebuild-tests` for the entire repository. The agent
+[compares the suites](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/testing/rebuilding-a-test-suite.md)
+and leaves a replacement for review only if it demonstrates a material
+improvement while preserving protection against consequential failures.
+
 Ask “Can this change land?” or “Ship this fix” and the model can invoke the **delivery** skill directly. Calling `$delivery` uses the same behavior. Use its two named modes to work on the delivery process itself.
 
 - `$delivery assess our path to production` traces a real change. Read the overall summary, scan **Implement → Land → Release → Confirm**, then choose an action beside a numbered finding. Each finding shows the current measure or state, what is acceptable, and the target for improvement. [Example assessment](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/release-engineering/guides/assessing-the-path-to-production.md#example-assessment)

@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-31
+
+- Added [Rebuilding a test suite](rebuilding-a-test-suite.md) as a draft alongside the guide to pruning. The new guide uses a checkout retry to show how a faster replacement can miss a consequential regression.
+
 ## 2026-12-19
 
 - Checked [Executable specifications](patterns/executable-specifications.md) against its 17 sources, completing the source verification outstanding since 2026-11-11. Updated the Dan North link, corrected four source titles, and brought the Iowa Student Loan account, the caution about attributing outcomes, and the scenario-outline point into line with their sources. Credited the four-layer model to Dave Farley as Sanderson does. Marked the pattern `stable`.

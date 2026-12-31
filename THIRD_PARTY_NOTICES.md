@@ -222,7 +222,8 @@ metadata gives the full record.
   Level syllabus, Gojko Adzic's Specification by Example, published studies
   of flaky tests, coverage, and test-suite reduction, NIST's combinatorial
   testing guidance, and public documentation for Cucumber, Pact, Playwright,
-  Cypress, Selenium, Testing Library, Storybook, Jest, and Nx.
+  Cypress, Selenium, Testing Library, Storybook, Jest, and Nx. The rebuild
+  guide draws on John McDowell’s [account of Fin’s test suite experiment](https://fin.ai/blog/should-you-rewrite-your-whole-test-suite).
 - **Release engineering.** The DORA research program, Rebecca Wirfs-Brock's
   agile landing zones, Trunk-Based Development, Thoughtworks's
   path-to-production mapping, the Git documentation, and accounts of

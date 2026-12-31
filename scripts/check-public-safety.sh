@@ -173,6 +173,7 @@ expected=(
   skills/okf
   skills/org-hq
   skills/prune
+  skills/rebuild-tests
   skills/reconcile
   skills/refresh
   skills/research
