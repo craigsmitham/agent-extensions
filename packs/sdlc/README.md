@@ -50,6 +50,14 @@ Ordinary requests such as “Where are releases waiting?” and “Speed up our 
 
 The shared knowledge bundle supports lookup by activity or by discipline. It covers business analysis, requirements engineering, architecture and design, software testing, release engineering, software operations, and project management. [Knowledge index](https://github.com/craigsmitham/agent-extensions/blob/main/knowledge/sdlc/src/index.md)
 
+## Upgrade from SDLC 2.3
+
+The pack now requires `rebuild-tests` 0.2.x. Check for separately pinned
+0.1.x versions before updating. A rebuild now covers every case in scope
+and preserves private evidence outside the repository. A previous run
+can supply useful findings. Resume an area only from a step whose evidence
+you can verify.
+
 ## Upgrade from SDLC 2.2
 
 The comparison procedure now lives in the
