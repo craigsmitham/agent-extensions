@@ -1,0 +1,22 @@
+{
+  "$schema": "https://axm.sh/schemas/skill.schema.json",
+  "owner": "@craigsmitham",
+  "type": "skill",
+  "name": "interface-copy",
+  "version": "0.1.0",
+  "description": "Write and review product UI copy. Make screens self-evident, eliminate redundant explanations and preserve essential guidance, risks and recovery steps.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/craigsmitham/agent-extensions",
+    "directory": "skills/interface-copy"
+  },
+  "homepage": "https://github.com/craigsmitham/agent-extensions",
+  "license": "MIT",
+  "keywords": [
+    "ux-writing",
+    "microcopy",
+    "content-design",
+    "accessibility",
+    "forms"
+  ]
+}

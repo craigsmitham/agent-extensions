@@ -169,6 +169,7 @@ expected=(
   skills/household-hq
   skills/improve
   skills/improve-whatever
+  skills/interface-copy
   skills/modularize
   skills/okf
   skills/org-hq

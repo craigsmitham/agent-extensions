@@ -46,7 +46,8 @@
     "codify": "workspace",
     "org-hq": "workspace",
     "household-hq": "workspace",
-    "rebuild-tests": "workspace"
+    "rebuild-tests": "workspace",
+    "interface-copy": "workspace"
   },
   "rules": {
     "use-effect": {

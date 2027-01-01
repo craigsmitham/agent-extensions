@@ -40,6 +40,7 @@ For the HQ family, see the [design](designs/hq.md) and [trial results](reviews/h
 
 | Skill | Purpose | Install |
 | --- | --- | --- |
+| [`interface-copy`](./skills/interface-copy/README.md) | Write and review product UI copy, remove unnecessary explanations and preserve important decisions. | `axm install @craigsmitham/skills/interface-copy` |
 | [`git-tidy`](./skills/git-tidy/README.md) | Scan Git repositories, group branch, worktree, and stash findings by action, and apply selected housekeeping batches. | `axm install @craigsmitham/skills/git-tidy` |
 | [`assess`](./skills/assess/README.md) | Assess the quality of a codebase or specified scope in light of its intended purpose, requirements, and context. | `axm install @craigsmitham/skills/assess` |
 | [`stabilize`](./skills/stabilize/README.md) | Stabilize a codebase or specified scope by correcting failures and material weaknesses in behavior or engineering feedback. | `axm install @craigsmitham/skills/stabilize` |
